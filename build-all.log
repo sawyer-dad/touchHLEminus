@@ -1,0 +1,1700 @@
+Submodule 'vendor/SDL' (https://github.com/libsdl-org/SDL.git) registered for path 'vendor/SDL'
+Submodule 'dynarmic' (https://github.com/touchHLE/dynarmic.git) registered for path 'vendor/dynarmic'
+Submodule 'openal-soft' (https://github.com/kcat/openal-soft) registered for path 'vendor/openal-soft'
+Submodule 'stb' (https://github.com/nothings/stb.git) registered for path 'vendor/stb'
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/SDL'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/dynarmic'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/openal-soft'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/stb'...
+Submodule path 'vendor/SDL': checked out '07d0f51fa292895443f563f0cbde4cb3802d87fa'
+Submodule path 'vendor/dynarmic': checked out 'e0f6bd9d0b48ed6e536672c0c9abbe87961be861'
+Submodule path 'vendor/openal-soft': checked out '23c8a35505fe6ab7a5c87754911a133b23ac75cf'
+From https://github.com/nothings/stb
+ * branch            9f1776a36d2a3d63c52f705c3a84b372cfed4340 -> FETCH_HEAD
+Submodule path 'vendor/stb': checked out '9f1776a36d2a3d63c52f705c3a84b372cfed4340'
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 101553425 bytes (97 MiB)
+
+Extracting archive: boost_1_81_0.7z
+--
+Path = boost_1_81_0.7z
+Type = 7z
+Physical Size = 101553425
+Headers Size = 805849
+Method = LZMA2:26
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Folders: 6951
+Files: 74085
+Size:       730345957
+Compressed: 101553425
+info: downloading component rust-std
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m cargo-ndk v3.5.4
+[1m[92m  Installing[0m cargo-ndk v3.5.4
+[1m[92m    Updating[0m crates.io index
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m camino v1.1.6
+[1m[92m  Downloaded[0m gumdrop_derive v0.8.1
+[1m[92m  Downloaded[0m iref v1.4.3
+[1m[92m  Downloaded[0m eieio v1.0.0
+[1m[92m  Downloaded[0m anyhow v1.0.75
+[1m[92m  Downloaded[0m equivalent v1.0.1
+[1m[92m  Downloaded[0m cargo-platform v0.1.5
+[1m[92m  Downloaded[0m errno v0.3.8
+[1m[92m  Downloaded[0m hashbrown v0.14.3
+[1m[92m  Downloaded[0m memchr v2.6.4
+[1m[92m  Downloaded[0m serde_spanned v0.6.4
+[1m[92m  Downloaded[0m thiserror-impl v1.0.50
+[1m[92m  Downloaded[0m winnow v0.5.26
+[1m[92m  Downloaded[0m once_cell v1.19.0
+[1m[92m  Downloaded[0m utf8-decode v1.0.1
+[1m[92m  Downloaded[0m bitflags v2.4.1
+[1m[92m  Downloaded[0m termcolor v1.4.0
+[1m[92m  Downloaded[0m toml_edit v0.21.0
+[1m[92m  Downloaded[0m is-terminal v0.4.9
+[1m[92m  Downloaded[0m dunce v1.0.4
+[1m[92m  Downloaded[0m serde v1.0.197
+[1m[92m  Downloaded[0m version_check v0.9.4
+[1m[92m  Downloaded[0m pathos v0.3.0
+[1m[92m  Downloaded[0m percent-encoding v2.3.1
+[1m[92m  Downloaded[0m quote v1.0.36
+[1m[92m  Downloaded[0m ryu v1.0.15
+[1m[92m  Downloaded[0m smallvec v1.11.2
+[1m[92m  Downloaded[0m toml_datetime v0.6.5
+[1m[92m  Downloaded[0m cargo_metadata v0.18.1
+[1m[92m  Downloaded[0m proc-macro2 v1.0.79
+[1m[92m  Downloaded[0m semver v1.0.20
+[1m[92m  Downloaded[0m pct-str v1.2.0
+[1m[92m  Downloaded[0m unicode-ident v1.0.12
+[1m[92m  Downloaded[0m gumdrop v0.8.1
+[1m[92m  Downloaded[0m log v0.4.20
+[1m[92m  Downloaded[0m thiserror v1.0.50
+[1m[92m  Downloaded[0m toml v0.8.8
+[1m[92m  Downloaded[0m indexmap v2.1.0
+[1m[92m  Downloaded[0m itoa v1.0.9
+[1m[92m  Downloaded[0m os_str_bytes v2.4.0
+[1m[92m  Downloaded[0m syn v1.0.109
+[1m[92m  Downloaded[0m serde_json v1.0.115
+[1m[92m  Downloaded[0m serde_derive v1.0.197
+[1m[92m  Downloaded[0m rustix v0.38.27
+[1m[92m  Downloaded[0m libc v0.2.150
+[1m[92m  Downloaded[0m syn v2.0.58
+[1m[92m  Downloaded[0m linux-raw-sys v0.4.12
+[1m[92m   Compiling[0m proc-macro2 v1.0.79
+[1m[92m   Compiling[0m unicode-ident v1.0.12
+[1m[92m   Compiling[0m serde v1.0.197
+[1m[92m   Compiling[0m syn v1.0.109
+[1m[92m   Compiling[0m thiserror v1.0.50
+[1m[92m   Compiling[0m libc v0.2.150
+[1m[92m   Compiling[0m serde_json v1.0.115
+[1m[92m   Compiling[0m utf8-decode v1.0.1
+[1m[92m   Compiling[0m equivalent v1.0.1
+[1m[92m   Compiling[0m semver v1.0.20
+[1m[92m   Compiling[0m camino v1.1.6
+[1m[92m   Compiling[0m hashbrown v0.14.3
+[1m[92m   Compiling[0m rustix v0.38.27
+[1m[92m   Compiling[0m pct-str v1.2.0
+[1m[92m   Compiling[0m smallvec v1.11.2
+[1m[92m   Compiling[0m quote v1.0.36
+[1m[92m   Compiling[0m linux-raw-sys v0.4.12
+[1m[92m   Compiling[0m syn v2.0.58
+[1m[92m   Compiling[0m indexmap v2.1.0
+[1m[92m   Compiling[0m anyhow v1.0.75
+[1m[92m   Compiling[0m ryu v1.0.15
+[1m[92m   Compiling[0m winnow v0.5.26
+[1m[92m   Compiling[0m bitflags v2.4.1
+[1m[92m   Compiling[0m itoa v1.0.9
+[1m[92m   Compiling[0m gumdrop_derive v0.8.1
+[1m[92m   Compiling[0m serde_derive v1.0.197
+[1m[92m   Compiling[0m thiserror-impl v1.0.50
+[1m[92m   Compiling[0m iref v1.4.3
+[1m[92m   Compiling[0m log v0.4.20
+[1m[92m   Compiling[0m eieio v1.0.0
+[1m[92m   Compiling[0m percent-encoding v2.3.1
+[1m[92m   Compiling[0m once_cell v1.19.0
+[1m[92m   Compiling[0m os_str_bytes v2.4.0
+[1m[92m   Compiling[0m gumdrop v0.8.1
+[1m[92m   Compiling[0m pathos v0.3.0
+[1m[92m   Compiling[0m is-terminal v0.4.9
+[1m[92m   Compiling[0m dunce v1.0.4
+[1m[92m   Compiling[0m version_check v0.9.4
+[1m[92m   Compiling[0m termcolor v1.4.0
+[1m[92m   Compiling[0m toml_datetime v0.6.5
+[1m[92m   Compiling[0m serde_spanned v0.6.4
+[1m[92m   Compiling[0m toml_edit v0.21.0
+[1m[92m   Compiling[0m cargo-platform v0.1.5
+[1m[92m   Compiling[0m cargo_metadata v0.18.1
+[1m[92m   Compiling[0m toml v0.8.8
+[1m[92m   Compiling[0m cargo-ndk v3.5.4
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 19.70s
+[1m[92m  Installing[0m /home/runner/.cargo/bin/cargo-ndk
+[1m[92m  Installing[0m /home/runner/.cargo/bin/cargo-ndk-env
+[1m[92m   Installed[0m package `cargo-ndk v3.5.4` (executables `cargo-ndk`, `cargo-ndk-env`)
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 136920070 bytes (131 MiB)
+
+Extracting archive: gradle-8.11.1-bin.zip
+--
+Path = gradle-8.11.1-bin.zip
+Type = zip
+Physical Size = 136920070
+
+Everything is Ok
+
+Folders: 6
+Files: 314
+Size:       151472599
+Compressed: 136920070
+total 88
+drwxrwxrwx 22 root root 4096 Dec 14 21:36 .
+drwxrwxrwx 11 root root 4096 Dec 14 21:38 ..
+drwxrwxrwx  6 root root 4096 Dec 14 21:36 android-34
+drwxrwxrwx  6 root root 4096 Dec 14 21:36 android-34-ext10
+total 20
+drwxrwxrwx  5 root root 4096 Dec 14 21:37 .
+drwxrwxrwx 11 root root 4096 Dec 14 21:38 ..
+drwxrwxrwx 11 root root 4096 Dec 14 21:37 27.3.13750724
+drwxrwxrwx 11 root root 4096 Dec 14 21:37 29.0.14206865
+drwxrwxrwx 10 root root 4096 Dec 14 21:37 30.0.16248370
+Downloading android-ndk-r25c...
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 41 506.5M  41 209.6M   0      0 198.0M      0   00:02   00:01   00:01 198.1M100 506.5M 100 506.5M   0      0 251.4M      0   00:02   00:02         198.1M100 506.5M 100 506.5M   0      0 251.4M      0   00:02   00:02         198.1M100 506.5M 100 506.5M   0      0 251.4M      0   00:02   00:02         198.1M
+Extracted NDK to /home/runner/work/touchHLEminus/touchHLEminus/android-ndk
+Pkg.Desc = Android NDK
+Pkg.Revision = 25.2.9519653
+sdk.dir=/usr/local/lib/android/sdk
+ndk.dir=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c
+Platform 34 android.jar verified.
+=== Phase 1: Fast Kotlin/Java/AAPT2 compile check (native Rust skipped) ===
+
+Welcome to Gradle 8.11.1!
+
+Here are the highlights of this release:
+ - Parallel load and store for Configuration Cache
+ - Java compilation errors at the end of the build output
+ - Consolidated report for warnings and deprecations
+
+For more details see https://docs.gradle.org/8.11.1/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :app
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:generateReleaseBuildConfig
+> Task :app:checkReleaseAarMetadata
+> Task :app:generateReleaseResValues
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:mergeReleaseResources
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:processReleaseManifestForPackage
+> Task :app:javaPreCompileRelease
+> Task :app:processReleaseResources
+> Task :app:compileReleaseKotlin
+
+> Task :app:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+[Incubating] Problems report is available at: file:///home/runner/work/touchHLEminus/touchHLEminus/android/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 20s
+15 actionable tasks: 15 executed
+=== Phase 2: Full assembleRelease (Rust native + APK packaging) ===
+
+> Configure project :app
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :app:compileReleaseKotlin UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:configureNdkBuildDebug[arm64-v8a]
+> Task :app:buildNdkBuildDebug[arm64-v8a]
+> Task :app:externalNativeBuildRelease
+> Task :app:generateReleaseAssets UP-TO-DATE
+
+> Task :app:buildCargoNdkRelease
+    Building arm64-v8a (aarch64-linux-android)
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m byteorder v1.4.3
+[1m[92m  Downloaded[0m base64 v0.22.1
+[1m[92m  Downloaded[0m adler v1.0.2
+[1m[92m  Downloaded[0m bytemuck v1.14.3
+[1m[92m  Downloaded[0m unicode-width v0.1.10
+[1m[92m  Downloaded[0m ab_glyph_rasterizer v0.1.8
+[1m[92m  Downloaded[0m autocfg v1.1.0
+[1m[92m  Downloaded[0m bitflags v1.3.2
+[1m[92m  Downloaded[0m block-buffer v0.10.4
+[1m[92m  Downloaded[0m zip v0.6.4
+[1m[92m  Downloaded[0m ansi_term v0.12.1
+[1m[92m  Downloaded[0m camino v1.1.2
+[1m[92m  Downloaded[0m bitflags v2.11.0
+[1m[92m  Downloaded[0m bstr v0.2.17
+[1m[92m  Downloaded[0m anyhow v1.0.68
+[1m[92m  Downloaded[0m flate2 v1.0.25
+[1m[92m  Downloaded[0m atty v0.2.14
+[1m[92m  Downloaded[0m cargo-license v0.5.1
+[1m[92m  Downloaded[0m equivalent v1.0.2
+[1m[92m  Downloaded[0m extended v0.1.0
+[1m[92m  Downloaded[0m generic-array v0.14.7
+[1m[92m  Downloaded[0m textwrap v0.16.0
+[1m[92m  Downloaded[0m version-compare v0.1.1
+[1m[92m  Downloaded[0m memchr v2.5.0
+[1m[92m  Downloaded[0m serde v1.0.228
+[1m[92m  Downloaded[0m clap v3.2.23
+[1m[92m  Downloaded[0m csv-core v0.1.10
+[1m[92m  Downloaded[0m time-core v0.1.6
+[1m[92m  Downloaded[0m windows-link v0.2.0
+[1m[92m  Downloaded[0m clap_derive v3.2.18
+[1m[92m  Downloaded[0m clap_lex v0.2.4
+[1m[92m  Downloaded[0m deranged v0.5.5
+[1m[92m  Downloaded[0m corosensei v0.3.2
+[1m[92m  Downloaded[0m log v0.4.17
+[1m[92m  Downloaded[0m symphonia v0.6.0
+[1m[92m  Downloaded[0m syn v1.0.105
+[1m[92m  Downloaded[0m md-5 v0.10.6
+[1m[92m  Downloaded[0m symphonia-format-caf v0.6.0
+[1m[92m  Downloaded[0m hashbrown v0.16.1
+[1m[92m  Downloaded[0m proc-macro-error-attr v1.0.4
+[1m[92m  Downloaded[0m time-macros v0.2.24
+[1m[92m  Downloaded[0m symphonia-core v0.6.0
+[1m[92m  Downloaded[0m digest v0.10.7
+[1m[92m  Downloaded[0m scopeguard v1.2.0
+[1m[92m  Downloaded[0m itoa v0.4.8
+[1m[92m  Downloaded[0m num-traits v0.2.19
+[1m[92m  Downloaded[0m unicode-ident v1.0.5
+[1m[92m  Downloaded[0m nibarchive v0.1.0
+[1m[92m  Downloaded[0m ryu v1.0.12
+[1m[92m  Downloaded[0m toml v0.5.11
+[1m[92m  Downloaded[0m typenum v1.19.0
+[1m[92m  Downloaded[0m uuid v1.2.2
+[1m[92m  Downloaded[0m xml-rs v0.8.4
+[1m[92m  Downloaded[0m time v0.3.44
+[1m[92m  Downloaded[0m ttf-parser v0.15.2
+[1m[92m  Downloaded[0m heck v0.4.1
+[1m[92m  Downloaded[0m strsim v0.10.0
+[1m[92m  Downloaded[0m cargo_metadata v0.15.3
+[1m[92m  Downloaded[0m gl_generator v0.14.0
+[1m[92m  Downloaded[0m crypto-common v0.1.7
+[1m[92m  Downloaded[0m itoa v1.0.4
+[1m[92m  Downloaded[0m sha1 v0.10.6
+[1m[92m  Downloaded[0m symphonia-metadata v0.6.0
+[1m[92m  Downloaded[0m cargo-platform v0.1.2
+[1m[92m  Downloaded[0m lazy_static v1.4.0
+[1m[92m  Downloaded[0m cfg-if v1.0.0
+[1m[92m  Downloaded[0m windows-sys v0.61.0
+[1m[92m  Downloaded[0m getopts v0.2.21
+[1m[92m  Downloaded[0m semver v1.0.16
+[1m[92m  Downloaded[0m symphonia-common v0.6.0
+[1m[92m  Downloaded[0m symphonia-codec-adpcm v0.6.0
+[1m[92m  Downloaded[0m thiserror-impl v1.0.37
+[1m[92m  Downloaded[0m symphonia-codec-alac v0.6.0
+[1m[92m  Downloaded[0m cpufeatures v0.2.17
+[1m[92m  Downloaded[0m once_cell v1.17.0
+[1m[92m  Downloaded[0m rusttype v0.9.3
+[1m[92m  Downloaded[0m symphonia-codec-aac v0.6.0
+[1m[92m  Downloaded[0m symphonia-format-riff v0.6.0
+[1m[92m  Downloaded[0m termcolor v1.2.0
+[1m[92m  Downloaded[0m cmake v0.1.49
+[1m[92m  Downloaded[0m powerfmt v0.2.0
+[1m[92m  Downloaded[0m quote v1.0.42
+[1m[92m  Downloaded[0m symphonia-codec-pcm v0.6.0
+[1m[92m  Downloaded[0m num-complex v0.4.6
+[1m[92m  Downloaded[0m num-conv v0.1.0
+[1m[92m  Downloaded[0m os_str_bytes v6.4.1
+[1m[92m  Downloaded[0m proc-macro-error v1.0.4
+[1m[92m  Downloaded[0m thiserror v1.0.37
+[1m[92m  Downloaded[0m hound v3.5.0
+[1m[92m  Downloaded[0m plist v1.8.0
+[1m[92m  Downloaded[0m crc32fast v1.3.2
+[1m[92m  Downloaded[0m getrandom v0.2.17
+[1m[92m  Downloaded[0m proc-macro2 v1.0.103
+[1m[92m  Downloaded[0m serde_core v1.0.228
+[1m[92m  Downloaded[0m symphonia-format-isomp4 v0.6.0
+[1m[92m  Downloaded[0m miniz_oxide v0.6.2
+[1m[92m  Downloaded[0m regex-lite v0.1.9
+[1m[92m  Downloaded[0m serde_derive v1.0.228
+[1m[92m  Downloaded[0m symphonia-bundle-mp3 v0.6.0
+[1m[92m  Downloaded[0m cc v1.0.83
+[1m[92m  Downloaded[0m indexmap v1.9.2
+[1m[92m  Downloaded[0m smallvec v1.15.1
+[1m[92m  Downloaded[0m indexmap v2.12.1
+[1m[92m  Downloaded[0m owned_ttf_parser v0.15.2
+[1m[92m  Downloaded[0m hashbrown v0.12.3
+[1m[92m  Downloaded[0m regex-automata v0.1.10
+[1m[92m  Downloaded[0m serde_json v1.0.91
+[1m[92m  Downloaded[0m mach_object v0.1.17
+[1m[92m  Downloaded[0m quick-xml v0.38.4
+[1m[92m  Downloaded[0m syn v2.0.111
+[1m[92m  Downloaded[0m khronos_api v3.1.0
+[1m[92m  Downloaded[0m encoding_rs v0.8.35
+[1m[92m  Downloaded[0m libc v0.2.180
+[1m[92m  Downloaded[0m csv v1.1.6
+[1m[92m   Compiling[0m autocfg v1.1.0
+[1m[92m   Compiling[0m proc-macro2 v1.0.103
+[1m[92m   Compiling[0m libc v0.2.180
+[1m[92m   Compiling[0m quote v1.0.42
+[1m[92m   Compiling[0m unicode-ident v1.0.5
+[1m[92m   Compiling[0m cfg-if v1.0.0
+[1m[92m   Compiling[0m log v0.4.17
+[1m[92m   Compiling[0m version_check v0.9.4
+[1m[92m   Compiling[0m serde_core v1.0.228
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m lazy_static v1.4.0
+[1m[92m   Compiling[0m syn v2.0.111
+[1m[92m   Compiling[0m cc v1.0.83
+[1m[92m   Compiling[0m serde v1.0.228
+[1m[92m   Compiling[0m syn v1.0.105
+[1m[92m   Compiling[0m num-complex v0.4.6
+[1m[92m   Compiling[0m cmake v0.1.49
+[1m[92m   Compiling[0m smallvec v1.15.1
+[1m[92m   Compiling[0m bitflags v2.11.0
+[1m[92m   Compiling[0m bytemuck v1.14.3
+[1m[92m   Compiling[0m symphonia-core v0.6.0
+[1m[92m   Compiling[0m serde_derive v1.0.228
+[1m[92m   Compiling[0m thiserror v1.0.37
+[1m[92m   Compiling[0m proc-macro-error-attr v1.0.4
+[1m[92m   Compiling[0m regex-lite v0.1.9
+[1m[92m   Compiling[0m typenum v1.19.0
+[1m[92m   Compiling[0m khronos_api v3.1.0
+[1m[92m   Compiling[0m memchr v2.5.0
+[1m[92m   Compiling[0m thiserror-impl v1.0.37
+[1m[92m   Compiling[0m symphonia-metadata v0.6.0
+[1m[92m   Compiling[0m generic-array v0.14.7
+[1m[92m   Compiling[0m proc-macro-error v1.0.4
+[1m[92m   Compiling[0m indexmap v1.9.2
+[1m[92m   Compiling[0m version-compare v0.1.1
+[1m[92m   Compiling[0m ryu v1.0.12
+[1m[92m   Compiling[0m xml-rs v0.8.4
+[1m[92m   Compiling[0m semver v1.0.16
+[1m[92m   Compiling[0m camino v1.1.2
+[1m[92m   Compiling[0m serde_json v1.0.91
+[1m[92m   Compiling[0m sdl2-sys v0.37.0 (https://github.com/touchHLE/rust-sdl2?tag=touchHLE-3#b67f98fe)
+[1m[92m   Compiling[0m gl_generator v0.14.0
+[1m[92m   Compiling[0m symphonia-common v0.6.0
+[1m[92m   Compiling[0m itoa v1.0.4
+[1m[92m   Compiling[0m regex-automata v0.1.10
+[1m[92m   Compiling[0m anyhow v1.0.68
+[1m[92m   Compiling[0m os_str_bytes v6.4.1
+[1m[92m   Compiling[0m heck v0.4.1
+[1m[92m   Compiling[0m hashbrown v0.12.3
+[1m[92m   Compiling[0m bstr v0.2.17
+[1m[92m   Compiling[0m clap_derive v3.2.18
+[1m[92m   Compiling[0m clap_lex v0.2.4
+[1m[92m   Compiling[0m csv-core v0.1.10
+[1m[92m   Compiling[0m cargo-platform v0.1.2
+[1m[92m   Compiling[0m atty v0.2.14
+[1m[92m   Compiling[0m termcolor v1.2.0
+[1m[92m   Compiling[0m unicode-width v0.1.10
+[1m[92m   Compiling[0m textwrap v0.16.0
+[1m[92m   Compiling[0m powerfmt v0.2.0
+[1m[92m   Compiling[0m num-conv v0.1.0
+[1m[92m   Compiling[0m bitflags v1.3.2
+[1m[92m   Compiling[0m once_cell v1.17.0
+[1m[92m   Compiling[0m crc32fast v1.3.2
+[1m[92m   Compiling[0m time-core v0.1.6
+[1m[92m   Compiling[0m strsim v0.10.0
+[1m[92m   Compiling[0m itoa v0.4.8
+[1m[92m   Compiling[0m time-macros v0.2.24
+[1m[92m   Compiling[0m csv v1.1.6
+[1m[92m   Compiling[0m clap v3.2.23
+[1m[92m   Compiling[0m deranged v0.5.5
+[1m[92m   Compiling[0m getopts v0.2.21
+[1m[92m   Compiling[0m cargo_metadata v0.15.3
+[1m[92m   Compiling[0m block-buffer v0.10.4
+[1m[92m   Compiling[0m crypto-common v0.1.7
+[1m[92m   Compiling[0m toml v0.5.11
+[1m[92m   Compiling[0m ansi_term v0.12.1
+[1m[92m   Compiling[0m adler v1.0.2
+[1m[92m   Compiling[0m miniz_oxide v0.6.2
+[1m[92m   Compiling[0m cargo-license v0.5.1
+[1m[92m   Compiling[0m time v0.3.44
+[1m[92m   Compiling[0m digest v0.10.7
+[1m[92m   Compiling[0m touchHLE_gl_bindings v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/gles/gl_bindings)
+[1m[92m   Compiling[0m getrandom v0.2.17
+[1m[92m   Compiling[0m touchHLE_openal_soft_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/audio/openal_soft_wrapper)
+[1m[92m   Compiling[0m touchHLE_dynarmic_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/cpu/dynarmic_wrapper)
+[1m[92m   Compiling[0m touchHLE_pvrt_decompress_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/image/pvrt_decompress_wrapper)
+[1m[92m   Compiling[0m touchHLE_stb_image_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/image/stb_image_wrapper)
+[1m[92m   Compiling[0m corosensei v0.3.2
+[1m[92m   Compiling[0m byteorder v1.4.3
+[1m[92m   Compiling[0m ttf-parser v0.15.2
+[1m[92m   Compiling[0m hashbrown v0.16.1
+[1m[92m   Compiling[0m extended v0.1.0
+[1m[92m   Compiling[0m sdl2 v0.37.0 (https://github.com/touchHLE/rust-sdl2?tag=touchHLE-3#b67f98fe)
+[1m[92m   Compiling[0m touchHLE_version v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/version)
+[1m[92m   Compiling[0m equivalent v1.0.2
+[1m[92m   Compiling[0m indexmap v2.12.1
+[1m[33mwarning[0m: touchHLE_version@0.3.0: Cargo.toml version (v0.3.0) is not a prefix of `git describe` version (1118fb01)!
+[1m[92m   Compiling[0m symphonia-format-riff v0.6.0
+[1m[92m   Compiling[0m owned_ttf_parser v0.15.2
+[1m[92m   Compiling[0m uuid v1.2.2
+[1m[92m   Compiling[0m flate2 v1.0.25
+[1m[92m   Compiling[0m quick-xml v0.38.4
+[1m[92m   Compiling[0m touchHLE v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus)
+[1m[92m   Compiling[0m symphonia-format-caf v0.6.0
+[1m[92m   Compiling[0m symphonia-format-isomp4 v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-aac v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-alac v0.6.0
+[1m[92m   Compiling[0m symphonia-bundle-mp3 v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-pcm v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-adpcm v0.6.0
+[1m[92m   Compiling[0m cpufeatures v0.2.17
+[1m[92m   Compiling[0m base64 v0.22.1
+[1m[92m   Compiling[0m ab_glyph_rasterizer v0.1.8
+[1m[92m   Compiling[0m scopeguard v1.2.0
+[1m[92m   Compiling[0m windows-link v0.2.0
+[1m[92m   Compiling[0m windows-sys v0.61.0
+[1m[92m   Compiling[0m rusttype v0.9.3
+[1m[92m   Compiling[0m plist v1.8.0
+[1m[92m   Compiling[0m sha1 v0.10.6
+[1m[92m   Compiling[0m symphonia v0.6.0
+[1m[92m   Compiling[0m zip v0.6.4
+[1m[92m   Compiling[0m mach_object v0.1.17
+[1m[91merror[0m: failed to run custom build command for `sdl2-sys v0.37.0 (https://github.com/touchHLE/rust-sdl2?tag=touchHLE-3#b67f98fe)`
+
+Caused by:
+  process didn't exit successfully: `/home/runner/work/touchHLEminus/touchHLEminus/target/release/build/sdl2-sys/8d7f931b5bcd96ef/out/build_script_build` (exit status: 101)
+  --- stdout
+  CMAKE_TOOLCHAIN_FILE_aarch64-linux-android = None
+  CMAKE_TOOLCHAIN_FILE_aarch64_linux_android = None
+  TARGET_CMAKE_TOOLCHAIN_FILE = None
+  CMAKE_TOOLCHAIN_FILE = None
+  CMAKE_GENERATOR_aarch64-linux-android = None
+  CMAKE_GENERATOR_aarch64_linux_android = None
+  TARGET_CMAKE_GENERATOR = None
+  CMAKE_GENERATOR = None
+  CMAKE_PREFIX_PATH_aarch64-linux-android = None
+  CMAKE_PREFIX_PATH_aarch64_linux_android = None
+  TARGET_CMAKE_PREFIX_PATH = None
+  CMAKE_PREFIX_PATH = None
+  CMAKE_aarch64-linux-android = None
+  CMAKE_aarch64_linux_android = None
+  TARGET_CMAKE = None
+  CMAKE = Some("/home/runner/work/touchHLEminus/touchHLEminus/vendor/cmake/bin/cmake")
+  running: cd "/home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/build" && CMAKE_PREFIX_PATH="" "/home/runner/work/touchHLEminus/touchHLEminus/vendor/cmake/bin/cmake" "/home/runner/.cargo/git/checkouts/rust-sdl2-ea3c374813cf7148/b67f98f/sdl2-sys/SDL" "-DCMAKE_CONFIGURATION_TYPES=Release" "-DANDROID_NDK=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c" "-DSDL_SHARED=ON" "-DSDL_STATIC=OFF" "-DCMAKE_SYSTEM_NAME=Android" "-DCMAKE_SYSTEM_PROCESSOR=aarch64" "-DCMAKE_INSTALL_PREFIX=/home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out" "-DCMAKE_C_FLAGS= -fcommon -DANDROID -ffunction-sections -fdata-sections -fPIC --target=aarch64-linux-android --target=aarch64-linux-android21" "-DCMAKE_C_COMPILER=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" "-DCMAKE_CXX_FLAGS= -DANDROID -ffunction-sections -fdata-sections -fPIC --target=aarch64-linux-android --target=aarch64-linux-android21" "-DCMAKE_CXX_COMPILER=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++" "-DCMAKE_ASM_FLAGS= -DANDROID -ffunction-sections -fdata-sections -fPIC --target=aarch64-linux-android --target=aarch64-linux-android21" "-DCMAKE_ASM_COMPILER=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang" "-DCMAKE_BUILD_TYPE=Release"
+  -- Android: Targeting API '21' with architecture 'arm64', ABI 'arm64-v8a', and processor 'aarch64'
+  -- Android: Selected unified Clang toolchain
+  -- The C compiler identification is Clang 14.0.7
+  -- The CXX compiler identification is Clang 14.0.7
+  -- Detecting C compiler ABI info
+  -- Detecting C compiler ABI info - done
+  -- Check for working C compiler: /home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang - skipped
+  -- Detecting C compile features
+  -- Detecting C compile features - done
+  -- Detecting CXX compiler ABI info
+  -- Detecting CXX compiler ABI info - done
+  -- Check for working CXX compiler: /home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++ - skipped
+  -- Detecting CXX compile features
+  -- Detecting CXX compile features - done
+  -- Found PkgConfig: /usr/bin/pkg-config (found version "2.5.1")
+  -- Looking for __GLIBC__
+  -- Looking for __GLIBC__ - not found
+  -- Performing Test HAVE_GCC_WALL
+  -- Performing Test HAVE_GCC_WALL - Success
+  -- Performing Test HAVE_GCC_NO_STRICT_ALIASING
+  -- Performing Test HAVE_GCC_NO_STRICT_ALIASING - Success
+  -- Performing Test HAVE_GCC_WDECLARATION_AFTER_STATEMENT
+  -- Performing Test HAVE_GCC_WDECLARATION_AFTER_STATEMENT - Success
+  -- Performing Test HAVE_GCC_ATOMICS
+  -- Performing Test HAVE_GCC_ATOMICS - Success
+  -- Performing Test HAVE_GCC_PREFERRED_STACK_BOUNDARY
+  -- Performing Test HAVE_GCC_PREFERRED_STACK_BOUNDARY - Failed
+  -- Performing Test HAVE_GCC_FVISIBILITY
+  -- Performing Test HAVE_GCC_FVISIBILITY - Success
+  -- Performing Test HAVE_GCC_WSHADOW
+  -- Performing Test HAVE_GCC_WSHADOW - Success
+  -- Performing Test HAVE_NO_UNDEFINED
+  -- Performing Test HAVE_NO_UNDEFINED - Success
+  -- Performing Test HAVE_MMX
+  -- Performing Test HAVE_MMX - Failed
+  -- Performing Test HAVE_3DNOW
+  -- Performing Test HAVE_3DNOW - Failed
+  -- Performing Test HAVE_SSE
+  -- Performing Test HAVE_SSE - Failed
+  -- Performing Test HAVE_SSE2
+  -- Performing Test HAVE_SSE2 - Failed
+  -- Performing Test HAVE_SSE3
+  -- Performing Test HAVE_SSE3 - Failed
+  -- Looking for immintrin.h
+  -- Looking for immintrin.h - not found
+  -- Performing Test HAVE_ALTIVEC_H_HDR
+  -- Performing Test HAVE_ALTIVEC_H_HDR - Failed
+  -- Performing Test HAVE_ALTIVEC
+  -- Performing Test HAVE_ALTIVEC - Failed
+  -- Looking for ctype.h
+  -- Looking for ctype.h - found
+  -- Looking for float.h
+  -- Looking for float.h - found
+  -- Looking for iconv.h
+  -- Looking for iconv.h - found
+  -- Looking for inttypes.h
+  -- Looking for inttypes.h - found
+  -- Looking for limits.h
+  -- Looking for limits.h - found
+  -- Looking for malloc.h
+  -- Looking for malloc.h - found
+  -- Looking for math.h
+  -- Looking for math.h - found
+  -- Looking for memory.h
+  -- Looking for memory.h - found
+  -- Looking for signal.h
+  -- Looking for signal.h - found
+  -- Looking for stdarg.h
+  -- Looking for stdarg.h - found
+  -- Looking for stddef.h
+  -- Looking for stddef.h - found
+  -- Looking for stdint.h
+  -- Looking for stdint.h - found
+  -- Looking for stdio.h
+  -- Looking for stdio.h - found
+  -- Looking for stdlib.h
+  -- Looking for stdlib.h - found
+  -- Looking for string.h
+  -- Looking for string.h - found
+  -- Looking for strings.h
+  -- Looking for strings.h - found
+  -- Looking for sys/types.h
+  -- Looking for sys/types.h - found
+  -- Looking for wchar.h
+  -- Looking for wchar.h - found
+  -- Looking for libunwind.h
+  -- Looking for libunwind.h - not found
+  -- Looking for linux/input.h
+  -- Looking for linux/input.h - found
+  -- Looking for 7 include files stddef.h, ..., float.h
+  -- Looking for 7 include files stddef.h, ..., float.h - found
+  -- Looking for M_PI
+  -- Looking for M_PI - found
+  -- Performing Test HAVE_MPROTECT
+  -- Performing Test HAVE_MPROTECT - Success
+  -- Looking for strtod
+  -- Looking for strtod - found
+  -- Looking for malloc
+  -- Looking for malloc - found
+  -- Looking for calloc
+  -- Looking for calloc - found
+  -- Looking for realloc
+  -- Looking for realloc - found
+  -- Looking for free
+  -- Looking for free - found
+  -- Looking for getenv
+  -- Looking for getenv - found
+  -- Looking for setenv
+  -- Looking for setenv - found
+  -- Looking for putenv
+  -- Looking for putenv - found
+  -- Looking for unsetenv
+  -- Looking for unsetenv - found
+  -- Looking for bsearch
+  -- Looking for bsearch - found
+  -- Looking for qsort
+  -- Looking for qsort - found
+  -- Looking for abs
+  -- Looking for abs - found
+  -- Looking for bcopy
+  -- Looking for bcopy - found
+  -- Looking for memset
+  -- Looking for memset - found
+  -- Looking for memcpy
+  -- Looking for memcpy - found
+  -- Looking for memmove
+  -- Looking for memmove - found
+  -- Looking for memcmp
+  -- Looking for memcmp - found
+  -- Looking for strlen
+  -- Looking for strlen - found
+  -- Looking for strlcpy
+  -- Looking for strlcpy - found
+  -- Looking for strlcat
+  -- Looking for strlcat - found
+  -- Looking for _strrev
+  -- Looking for _strrev - not found
+  -- Looking for _strupr
+  -- Looking for _strupr - not found
+  -- Looking for _strlwr
+  -- Looking for _strlwr - not found
+  -- Looking for index
+  -- Looking for index - not found
+  -- Looking for rindex
+  -- Looking for rindex - not found
+  -- Looking for strchr
+  -- Looking for strchr - found
+  -- Looking for strrchr
+  -- Looking for strrchr - found
+  -- Looking for strstr
+  -- Looking for strstr - found
+  -- Looking for strtok_r
+  -- Looking for strtok_r - found
+  -- Looking for itoa
+  -- Looking for itoa - not found
+  -- Looking for _ltoa
+  -- Looking for _ltoa - not found
+  -- Looking for _uitoa
+  -- Looking for _uitoa - not found
+  -- Looking for _ultoa
+  -- Looking for _ultoa - not found
+  -- Looking for strtol
+  -- Looking for strtol - found
+  -- Looking for strtoul
+  -- Looking for strtoul - found
+  -- Looking for _i64toa
+  -- Looking for _i64toa - not found
+  -- Looking for _ui64toa
+  -- Looking for _ui64toa - not found
+  -- Looking for strtoll
+  -- Looking for strtoll - found
+  -- Looking for strtoull
+  -- Looking for strtoull - found
+  -- Looking for atoi
+  -- Looking for atoi - found
+  -- Looking for atof
+  -- Looking for atof - found
+  -- Looking for strcmp
+  -- Looking for strcmp - found
+  -- Looking for strncmp
+  -- Looking for strncmp - found
+  -- Looking for _stricmp
+  -- Looking for _stricmp - not found
+  -- Looking for strcasecmp
+  -- Looking for strcasecmp - found
+  -- Looking for _strnicmp
+  -- Looking for _strnicmp - not found
+  -- Looking for strncasecmp
+  -- Looking for strncasecmp - found
+  -- Looking for strcasestr
+  -- Looking for strcasestr - found
+  -- Looking for wcscmp
+  -- Looking for wcscmp - found
+  -- Looking for _wcsdup
+  -- Looking for _wcsdup - not found
+  -- Looking for wcsdup
+  -- Looking for wcsdup - found
+  -- Looking for wcslcat
+  -- Looking for wcslcat - found
+  -- Looking for wcslcpy
+  -- Looking for wcslcpy - found
+  -- Looking for wcslen
+  -- Looking for wcslen - found
+  -- Looking for wcsncmp
+  -- Looking for wcsncmp - found
+  -- Looking for wcsstr
+  -- Looking for wcsstr - found
+  -- Looking for wcscasecmp
+  -- Looking for wcscasecmp - found
+  -- Looking for _wcsicmp
+  -- Looking for _wcsicmp - not found
+  -- Looking for wcsncasecmp
+  -- Looking for wcsncasecmp - found
+  -- Looking for _wcsnicmp
+  -- Looking for _wcsnicmp - not found
+  -- Looking for sscanf
+  -- Looking for sscanf - found
+  -- Looking for vsscanf
+  -- Looking for vsscanf - found
+  -- Looking for vsnprintf
+  -- Looking for vsnprintf - found
+  -- Looking for fopen64
+  -- Looking for fopen64 - not found
+  -- Looking for fseeko
+  -- Looking for fseeko - found
+  -- Looking for fseeko64
+  -- Looking for fseeko64 - not found
+  -- Looking for _Exit
+  -- Looking for _Exit - found
+  -- Looking for sigaction
+  -- Looking for sigaction - found
+  -- Looking for setjmp
+  -- Looking for setjmp - found
+  -- Looking for nanosleep
+  -- Looking for nanosleep - found
+  -- Looking for sysconf
+  -- Looking for sysconf - found
+  -- Looking for sysctlbyname
+  -- Looking for sysctlbyname - not found
+  -- Looking for getauxval
+  -- Looking for getauxval - found
+  -- Looking for elf_aux_info
+  -- Looking for elf_aux_info - not found
+  -- Looking for poll
+  -- Looking for poll - found
+  -- Looking for pow in m
+  -- Looking for pow in m - found
+  -- Looking for atan
+  -- Looking for atan - found
+  -- Looking for atan2
+  -- Looking for atan2 - found
+  -- Looking for atanf
+  -- Looking for atanf - found
+  -- Looking for atan2f
+  -- Looking for atan2f - found
+  -- Looking for ceil
+  -- Looking for ceil - found
+  -- Looking for ceilf
+  -- Looking for ceilf - found
+  -- Looking for copysign
+  -- Looking for copysign - found
+  -- Looking for copysignf
+  -- Looking for copysignf - found
+  -- Looking for cos
+  -- Looking for cos - found
+  -- Looking for cosf
+  -- Looking for cosf - found
+  -- Looking for exp
+  -- Looking for exp - found
+  -- Looking for expf
+  -- Looking for expf - found
+  -- Looking for fabs
+  -- Looking for fabs - found
+  -- Looking for fabsf
+  -- Looking for fabsf - found
+  -- Looking for floor
+  -- Looking for floor - found
+  -- Looking for floorf
+  -- Looking for floorf - found
+  -- Looking for fmod
+  -- Looking for fmod - found
+  -- Looking for fmodf
+  -- Looking for fmodf - found
+  -- Looking for log
+  -- Looking for log - found
+  -- Looking for logf
+  -- Looking for logf - found
+  -- Looking for log10
+  -- Looking for log10 - found
+  -- Looking for log10f
+  -- Looking for log10f - found
+  -- Looking for lround
+  -- Looking for lround - found
+  -- Looking for lroundf
+  -- Looking for lroundf - found
+  -- Looking for pow
+  -- Looking for pow - found
+  -- Looking for powf
+  -- Looking for powf - found
+  -- Looking for round
+  -- Looking for round - found
+  -- Looking for roundf
+  -- Looking for roundf - found
+  -- Looking for scalbn
+  -- Looking for scalbn - found
+  -- Looking for scalbnf
+  -- Looking for scalbnf - found
+  -- Looking for sin
+  -- Looking for sin - found
+  -- Looking for sinf
+  -- Looking for sinf - found
+  -- Looking for sqrt
+  -- Looking for sqrt - found
+  -- Looking for sqrtf
+  -- Looking for sqrtf - found
+  -- Looking for tan
+  -- Looking for tan - found
+  -- Looking for tanf
+  -- Looking for tanf - found
+  -- Looking for acos
+  -- Looking for acos - found
+  -- Looking for acosf
+  -- Looking for acosf - found
+  -- Looking for asin
+  -- Looking for asin - found
+  -- Looking for asinf
+  -- Looking for asinf - found
+  -- Looking for trunc
+  -- Looking for trunc - found
+  -- Looking for truncf
+  -- Looking for truncf - found
+  -- Looking for iconv_open in iconv
+  -- Looking for iconv_open in iconv - not found
+  -- Looking for iconv_open in c
+  -- Looking for iconv_open in c - not found
+  -- Looking for alloca.h
+  -- Looking for alloca.h - found
+  -- Looking for alloca
+  -- Looking for alloca - found
+  -- Looking for alloca
+  -- Looking for alloca - found
+  -- Looking for alloca
+  -- Looking for alloca - not found
+  -- Performing Test HAVE_SA_SIGACTION
+  -- Performing Test HAVE_SA_SIGACTION - Success
+  -- Looking for dlopen
+  -- Looking for dlopen - found
+  -- Performing Test HAVE_O_CLOEXEC
+  -- Performing Test HAVE_O_CLOEXEC - Success
+  -- Performing Test HAVE_ARM_MODE
+  -- Performing Test HAVE_ARM_MODE - Failed
+  -- Performing Test VULKAN_PASSED_ANDROID_CHECKS
+  -- Performing Test VULKAN_PASSED_ANDROID_CHECKS - Success
+  -- Performing Test HAVE_PTHREADS
+  -- Performing Test HAVE_PTHREADS - Success
+  -- Performing Test HAVE_RECURSIVE_MUTEXES
+  -- Performing Test HAVE_RECURSIVE_MUTEXES - Success
+  -- Performing Test HAVE_PTHREADS_SEM
+  -- Performing Test HAVE_PTHREADS_SEM - Success
+  -- Performing Test HAVE_SEM_TIMEDWAIT
+  -- Performing Test HAVE_SEM_TIMEDWAIT - Success
+  -- Looking for include file pthread.h
+  -- Looking for include file pthread.h - found
+  -- Looking for include file pthread_np.h
+  -- Looking for include file pthread_np.h - not found
+  -- Performing Test HAVE_PTHREAD_SETNAME_NP
+  -- Performing Test HAVE_PTHREAD_SETNAME_NP - Success
+  -- Found Git: /usr/bin/git (found version "2.56.1")
+  -- 
+  -- SDL2 was configured with the following options:
+  -- 
+  -- Platform: Android-21
+  -- 64-bit:   TRUE
+  -- Compiler: /home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/toolchains/llvm/prebuilt/linux-x86_64/bin/clang
+  -- Revision: SDL-2.26.4-g07d0f51fa
+  -- 
+  -- Subsystems:
+  --   Atomic:	ON
+  --   Audio:	ON
+  --   Video:	ON
+  --   Render:	ON
+  --   Events:	ON
+  --   Joystick:	ON
+  --   Haptic:	ON
+  --   Hidapi:	ON
+  --   Power:	ON
+  --   Threads:	ON
+  --   Timers:	ON
+  --   File:	ON
+  --   Loadso:	ON
+  --   CPUinfo:	ON
+  --   Filesystem:	ON
+  --   Sensor:	ON
+  --   Locale:	ON
+  --   Misc:	ON
+  -- 
+  -- Options:
+  --   SDL2_DISABLE_INSTALL        (Wanted: OFF): OFF
+  --   SDL2_DISABLE_SDL2MAIN       (Wanted: OFF): OFF
+  --   SDL2_DISABLE_UNINSTALL      (Wanted: OFF): OFF
+  --   SDL_3DNOW                   (Wanted: ON): OFF
+  --   SDL_ALSA                    (Wanted: OFF): OFF
+  --   SDL_ALSA_SHARED             (Wanted: OFF): OFF
+  --   SDL_ALTIVEC                 (Wanted: ON): OFF
+  --   SDL_ARMNEON                 (Wanted: OFF): OFF
+  --   SDL_ARMSIMD                 (Wanted: OFF): OFF
+  --   SDL_ARTS                    (Wanted: OFF): OFF
+  --   SDL_ARTS_SHARED             (Wanted: OFF): OFF
+  --   SDL_ASAN                    (Wanted: OFF): OFF
+  --   SDL_ASSEMBLY                (Wanted: ON): ON
+  --   SDL_ASSERTIONS              (Wanted: auto): auto
+  --   SDL_BACKGROUNDING_SIGNAL    (Wanted: OFF): OFF
+  --   SDL_CCACHE                  (Wanted: ON): OFF
+  --   SDL_CLOCK_GETTIME           (Wanted: ON): ON
+  --   SDL_COCOA                   (Wanted: OFF): OFF
+  --   SDL_DBUS                    (Wanted: OFF): OFF
+  --   SDL_DIRECTFB                (Wanted: OFF): OFF
+  --   SDL_DIRECTFB_SHARED         (Wanted: OFF): OFF
+  --   SDL_DIRECTX                 (Wanted: OFF): OFF
+  --   SDL_DISKAUDIO               (Wanted: ON): ON
+  --   SDL_DUMMYAUDIO              (Wanted: ON): ON
+  --   SDL_DUMMYVIDEO              (Wanted: ON): ON
+  --   SDL_ESD                     (Wanted: OFF): OFF
+  --   SDL_ESD_SHARED              (Wanted: OFF): OFF
+  --   SDL_FOREGROUNDING_SIGNAL    (Wanted: OFF): OFF
+  --   SDL_FUSIONSOUND             (Wanted: OFF): OFF
+  --   SDL_FUSIONSOUND_SHARED      (Wanted: OFF): OFF
+  --   SDL_GCC_ATOMICS             (Wanted: ON): ON
+  --   SDL_HIDAPI                  (Wanted: ON): ON
+  --   SDL_HIDAPI_JOYSTICK         (Wanted: ON): ON
+  --   SDL_HIDAPI_LIBUSB           (Wanted: OFF): OFF
+  --   SDL_IBUS                    (Wanted: OFF): OFF
+  --   SDL_INSTALL_TESTS           (Wanted: OFF): OFF
+  --   SDL_JACK                    (Wanted: OFF): OFF
+  --   SDL_JACK_SHARED             (Wanted: OFF): OFF
+  --   SDL_KMSDRM                  (Wanted: OFF): OFF
+  --   SDL_KMSDRM_SHARED           (Wanted: OFF): OFF
+  --   SDL_LIBC                    (Wanted: ON): ON
+  --   SDL_LIBSAMPLERATE           (Wanted: OFF): OFF
+  --   SDL_LIBSAMPLERATE_SHARED    (Wanted: OFF): OFF
+  --   SDL_METAL                   (Wanted: OFF): OFF
+  --   SDL_MMX                     (Wanted: ON): OFF
+  --   SDL_NAS                     (Wanted: OFF): OFF
+  --   SDL_NAS_SHARED              (Wanted: OFF): OFF
+  --   SDL_OFFSCREEN               (Wanted: ON): ON
+  --   SDL_OPENGL                  (Wanted: ON): OFF
+  --   SDL_OPENGLES                (Wanted: ON): ON
+  --   SDL_OSS                     (Wanted: OFF): OFF
+  --   SDL_PIPEWIRE                (Wanted: OFF): OFF
+  --   SDL_PIPEWIRE_SHARED         (Wanted: OFF): OFF
+  --   SDL_PTHREADS                (Wanted: ON): ON
+  --   SDL_PTHREADS_SEM            (Wanted: ON): ON
+  --   SDL_PULSEAUDIO              (Wanted: OFF): OFF
+  --   SDL_PULSEAUDIO_SHARED       (Wanted: OFF): OFF
+  --   SDL_RENDER_D3D              (Wanted: OFF): OFF
+  --   SDL_RENDER_METAL            (Wanted: OFF): OFF
+  --   SDL_RPATH                   (Wanted: OFF): OFF
+  --   SDL_RPI                     (Wanted: OFF): OFF
+  --   SDL_SNDIO                   (Wanted: OFF): OFF
+  --   SDL_SNDIO_SHARED            (Wanted: OFF): OFF
+  --   SDL_SSE                     (Wanted: ON): OFF
+  --   SDL_SSE2                    (Wanted: ON): OFF
+  --   SDL_SSE3                    (Wanted: ON): OFF
+  --   SDL_SSEMATH                 (Wanted: ON): ON
+  --   SDL_STATIC_PIC              (Wanted: OFF): OFF
+  --   SDL_SYSTEM_ICONV            (Wanted: ON): OFF
+  --   SDL_TESTS                   (Wanted: OFF): OFF
+  --   SDL_VENDOR_INFO             (Wanted: ): OFF
+  --   SDL_VIRTUAL_JOYSTICK        (Wanted: ON): ON
+  --   SDL_VIVANTE                 (Wanted: OFF): OFF
+  --   SDL_VULKAN                  (Wanted: ON): ON
+  --   SDL_WASAPI                  (Wanted: OFF): OFF
+  --   SDL_WAYLAND                 (Wanted: OFF): OFF
+  --   SDL_WAYLAND_LIBDECOR        (Wanted: OFF): OFF
+  --   SDL_WAYLAND_LIBDECOR_SHARED (Wanted: OFF): OFF
+  --   SDL_WAYLAND_QT_TOUCH        (Wanted: OFF): OFF
+  --   SDL_WAYLAND_SHARED          (Wanted: OFF): OFF
+  --   SDL_X11                     (Wanted: OFF): OFF
+  --   SDL_X11_SHARED              (Wanted: OFF): OFF
+  --   SDL_X11_XCURSOR             (Wanted: OFF): OFF
+  --   SDL_X11_XDBE                (Wanted: OFF): OFF
+  --   SDL_X11_XFIXES              (Wanted: OFF): OFF
+  --   SDL_X11_XINPUT              (Wanted: OFF): OFF
+  --   SDL_X11_XRANDR              (Wanted: OFF): OFF
+  --   SDL_X11_XSCRNSAVER          (Wanted: OFF): OFF
+  --   SDL_X11_XSHAPE              (Wanted: OFF): OFF
+  --   SDL_XINPUT                  (Wanted: OFF): OFF
+  -- 
+  --  CFLAGS:         -fcommon -DANDROID -ffunction-sections -fdata-sections -fPIC --target=aarch64-linux-android --target=aarch64-linux-android21 -idirafter "/home/runner/.cargo/git/checkouts/rust-sdl2-ea3c374813cf7148/b67f98f/sdl2-sys/SDL/src/video/khronos"
+  --  EXTRA_CFLAGS:   -Wall -fno-strict-aliasing -Wdeclaration-after-statement -fvisibility=hidden -Wshadow -fcolor-diagnostics
+  --  EXTRA_LDFLAGS:  -Wl,--no-undefined
+  --  EXTRA_LIBS:    m;OpenSLES;dl;log;android;GLESv1_CM;GLESv2
+  -- 
+  --  Build Shared Library: ON
+  --  Build Static Library: OFF
+  -- 
+  -- If something was not detected, although the libraries
+  -- were installed, then make sure you have set the
+  -- CFLAGS and LDFLAGS environment variables correctly.
+  -- 
+  -- Configuring done (9.9s)
+  -- Generating done (0.0s)
+  -- Build files have been written to: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/build
+  running: cd "/home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/build" && MAKEFLAGS="-j --jobserver-fds=3,9 --jobserver-auth=3,9" "/home/runner/work/touchHLEminus/touchHLEminus/vendor/cmake/bin/cmake" "--build" "." "--target" "install" "--config" "Release"
+  [  0%] Generating include/SDL.h
+  [  1%] Generating include/SDL_assert.h
+  [  1%] Generating include/SDL_atomic.h
+  [  1%] Generating include/SDL_audio.h
+  [  2%] Generating include/SDL_bits.h
+  [  2%] Generating include/SDL_blendmode.h
+  [  2%] Generating include/SDL_clipboard.h
+  [  3%] Generating include/SDL_copying.h
+  [  3%] Generating include/SDL_cpuinfo.h
+  [  3%] Generating include/SDL_egl.h
+  [  4%] Generating include/SDL_endian.h
+  [  4%] Generating include/SDL_error.h
+  [  4%] Generating include/SDL_events.h
+  [  5%] Generating include/SDL_filesystem.h
+  [  5%] Generating include/SDL_gamecontroller.h
+  [  6%] Generating include/SDL_gesture.h
+  [  6%] Generating include/SDL_guid.h
+  [  6%] Generating include/SDL_haptic.h
+  [  7%] Generating include/SDL_hidapi.h
+  [  7%] Generating include/SDL_hints.h
+  [  7%] Generating include/SDL_joystick.h
+  [  8%] Generating include/SDL_keyboard.h
+  [  8%] Generating include/SDL_keycode.h
+  [  8%] Generating include/SDL_loadso.h
+  [  9%] Generating include/SDL_locale.h
+  [  9%] Generating include/SDL_log.h
+  [ 10%] Generating include/SDL_main.h
+  [ 10%] Generating include/SDL_messagebox.h
+  [ 10%] Generating include/SDL_metal.h
+  [ 11%] Generating include/SDL_misc.h
+  [ 11%] Generating include/SDL_mouse.h
+  [ 11%] Generating include/SDL_mutex.h
+  [ 12%] Generating include/SDL_name.h
+  [ 12%] Generating include/SDL_opengl.h
+  [ 12%] Generating include/SDL_opengl_glext.h
+  [ 13%] Generating include/SDL_opengles.h
+  [ 13%] Generating include/SDL_opengles2.h
+  [ 13%] Generating include/SDL_opengles2_gl2.h
+  [ 14%] Generating include/SDL_opengles2_gl2ext.h
+  [ 14%] Generating include/SDL_opengles2_gl2platform.h
+  [ 15%] Generating include/SDL_opengles2_khrplatform.h
+  [ 15%] Generating include/SDL_pixels.h
+  [ 15%] Generating include/SDL_platform.h
+  [ 16%] Generating include/SDL_power.h
+  [ 16%] Generating include/SDL_quit.h
+  [ 16%] Generating include/SDL_rect.h
+  [ 17%] Generating include/SDL_render.h
+  [ 17%] Generating include/SDL_rwops.h
+  [ 17%] Generating include/SDL_scancode.h
+  [ 18%] Generating include/SDL_sensor.h
+  [ 18%] Generating include/SDL_shape.h
+  [ 19%] Generating include/SDL_stdinc.h
+  [ 19%] Generating include/SDL_surface.h
+  [ 19%] Generating include/SDL_system.h
+  [ 20%] Generating include/SDL_syswm.h
+  [ 20%] Generating include/SDL_test.h
+  [ 20%] Generating include/SDL_test_assert.h
+  [ 21%] Generating include/SDL_test_common.h
+  [ 21%] Generating include/SDL_test_compare.h
+  [ 21%] Generating include/SDL_test_crc32.h
+  [ 22%] Generating include/SDL_test_font.h
+  [ 22%] Generating include/SDL_test_fuzzer.h
+  [ 22%] Generating include/SDL_test_harness.h
+  [ 23%] Generating include/SDL_test_images.h
+  [ 23%] Generating include/SDL_test_log.h
+  [ 24%] Generating include/SDL_test_md5.h
+  [ 24%] Generating include/SDL_test_memory.h
+  [ 24%] Generating include/SDL_test_random.h
+  [ 25%] Generating include/SDL_thread.h
+  [ 25%] Generating include/SDL_timer.h
+  [ 25%] Generating include/SDL_touch.h
+  [ 26%] Generating include/SDL_types.h
+  [ 26%] Generating include/SDL_version.h
+  [ 26%] Generating include/SDL_video.h
+  [ 27%] Generating include/SDL_vulkan.h
+  [ 27%] Generating include/begin_code.h
+  [ 28%] Generating include/close_code.h
+  [ 28%] Built target sdl_headers_copy
+  [ 28%] Building C object CMakeFiles/SDL2main.dir/src/main/android/SDL_android_main.c.o
+  [ 29%] Linking C static library libSDL2main.a
+  [ 29%] Built target SDL2main
+  [ 29%] Building C object CMakeFiles/SDL2.dir/src/SDL.c.o
+  [ 29%] Building C object CMakeFiles/SDL2.dir/src/SDL_assert.c.o
+  [ 30%] Building C object CMakeFiles/SDL2.dir/src/SDL_dataqueue.c.o
+  [ 30%] Building C object CMakeFiles/SDL2.dir/src/SDL_error.c.o
+  [ 30%] Building C object CMakeFiles/SDL2.dir/src/SDL_guid.c.o
+  [ 31%] Building C object CMakeFiles/SDL2.dir/src/SDL_hints.c.o
+  [ 31%] Building C object CMakeFiles/SDL2.dir/src/SDL_list.c.o
+  [ 31%] Building C object CMakeFiles/SDL2.dir/src/SDL_log.c.o
+  [ 32%] Building C object CMakeFiles/SDL2.dir/src/SDL_utils.c.o
+  [ 32%] Building C object CMakeFiles/SDL2.dir/src/atomic/SDL_atomic.c.o
+  [ 32%] Building C object CMakeFiles/SDL2.dir/src/atomic/SDL_spinlock.c.o
+  [ 33%] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audio.c.o
+  [ 33%] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiocvt.c.o
+  [ 34%] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiodev.c.o
+  [ 34%] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_audiotypecvt.c.o
+  [ 34%] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_mixer.c.o
+  [ 35%] Building C object CMakeFiles/SDL2.dir/src/audio/SDL_wave.c.o
+  [ 35%] Building C object CMakeFiles/SDL2.dir/src/cpuinfo/SDL_cpuinfo.c.o
+  [ 35%] Building C object CMakeFiles/SDL2.dir/src/dynapi/SDL_dynapi.c.o
+  [ 36%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_clipboardevents.c.o
+  [ 36%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_displayevents.c.o
+  [ 36%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_dropevents.c.o
+  [ 37%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_events.c.o
+  [ 37%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_gesture.c.o
+  [ 37%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_keyboard.c.o
+  [ 38%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_keysym_to_scancode.c.o
+  [ 38%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_mouse.c.o
+  [ 39%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_quit.c.o
+  [ 39%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_scancode_tables.c.o
+  [ 39%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_touch.c.o
+  [ 40%] Building C object CMakeFiles/SDL2.dir/src/events/SDL_windowevents.c.o
+  [ 40%] Building C object CMakeFiles/SDL2.dir/src/events/imKStoUCS.c.o
+  [ 40%] Building C object CMakeFiles/SDL2.dir/src/file/SDL_rwops.c.o
+  [ 41%] Building C object CMakeFiles/SDL2.dir/src/haptic/SDL_haptic.c.o
+  [ 41%] Building C object CMakeFiles/SDL2.dir/src/hidapi/SDL_hidapi.c.o
+  [ 41%] Building C object CMakeFiles/SDL2.dir/src/joystick/SDL_gamecontroller.c.o
+  [ 42%] Building C object CMakeFiles/SDL2.dir/src/joystick/SDL_joystick.c.o
+  [ 42%] Building C object CMakeFiles/SDL2.dir/src/joystick/controller_type.c.o
+  [ 43%] Building C object CMakeFiles/SDL2.dir/src/libm/e_atan2.c.o
+  [ 43%] Building C object CMakeFiles/SDL2.dir/src/libm/e_exp.c.o
+  [ 43%] Building C object CMakeFiles/SDL2.dir/src/libm/e_fmod.c.o
+  [ 44%] Building C object CMakeFiles/SDL2.dir/src/libm/e_log.c.o
+  [ 44%] Building C object CMakeFiles/SDL2.dir/src/libm/e_log10.c.o
+  [ 44%] Building C object CMakeFiles/SDL2.dir/src/libm/e_pow.c.o
+  [ 45%] Building C object CMakeFiles/SDL2.dir/src/libm/e_rem_pio2.c.o
+  [ 45%] Building C object CMakeFiles/SDL2.dir/src/libm/e_sqrt.c.o
+  [ 45%] Building C object CMakeFiles/SDL2.dir/src/libm/k_cos.c.o
+  [ 46%] Building C object CMakeFiles/SDL2.dir/src/libm/k_rem_pio2.c.o
+  [ 46%] Building C object CMakeFiles/SDL2.dir/src/libm/k_sin.c.o
+  [ 46%] Building C object CMakeFiles/SDL2.dir/src/libm/k_tan.c.o
+  [ 47%] Building C object CMakeFiles/SDL2.dir/src/libm/s_atan.c.o
+  [ 47%] Building C object CMakeFiles/SDL2.dir/src/libm/s_copysign.c.o
+  [ 48%] Building C object CMakeFiles/SDL2.dir/src/libm/s_cos.c.o
+  [ 48%] Building C object CMakeFiles/SDL2.dir/src/libm/s_fabs.c.o
+  [ 48%] Building C object CMakeFiles/SDL2.dir/src/libm/s_floor.c.o
+  [ 49%] Building C object CMakeFiles/SDL2.dir/src/libm/s_scalbn.c.o
+  [ 49%] Building C object CMakeFiles/SDL2.dir/src/libm/s_sin.c.o
+  [ 49%] Building C object CMakeFiles/SDL2.dir/src/libm/s_tan.c.o
+  [ 50%] Building C object CMakeFiles/SDL2.dir/src/locale/SDL_locale.c.o
+  [ 50%] Building C object CMakeFiles/SDL2.dir/src/misc/SDL_url.c.o
+  [ 50%] Building C object CMakeFiles/SDL2.dir/src/power/SDL_power.c.o
+  [ 51%] Building C object CMakeFiles/SDL2.dir/src/render/SDL_d3dmath.c.o
+  [ 51%] Building C object CMakeFiles/SDL2.dir/src/render/SDL_render.c.o
+  [ 52%] Building C object CMakeFiles/SDL2.dir/src/render/SDL_yuv_sw.c.o
+  [ 52%] Building C object CMakeFiles/SDL2.dir/src/render/direct3d/SDL_render_d3d.c.o
+  [ 52%] Building C object CMakeFiles/SDL2.dir/src/render/direct3d/SDL_shaders_d3d.c.o
+  [ 53%] Building C object CMakeFiles/SDL2.dir/src/render/direct3d11/SDL_render_d3d11.c.o
+  [ 53%] Building C object CMakeFiles/SDL2.dir/src/render/direct3d11/SDL_shaders_d3d11.c.o
+  [ 53%] Building C object CMakeFiles/SDL2.dir/src/render/direct3d12/SDL_render_d3d12.c.o
+  [ 54%] Building C object CMakeFiles/SDL2.dir/src/render/direct3d12/SDL_shaders_d3d12.c.o
+  [ 54%] Building C object CMakeFiles/SDL2.dir/src/render/opengl/SDL_render_gl.c.o
+  [ 54%] Building C object CMakeFiles/SDL2.dir/src/render/opengl/SDL_shaders_gl.c.o
+  [ 55%] Building C object CMakeFiles/SDL2.dir/src/render/opengles/SDL_render_gles.c.o
+  [ 55%] Building C object CMakeFiles/SDL2.dir/src/render/opengles2/SDL_render_gles2.c.o
+  [ 55%] Building C object CMakeFiles/SDL2.dir/src/render/opengles2/SDL_shaders_gles2.c.o
+  [ 56%] Building C object CMakeFiles/SDL2.dir/src/render/ps2/SDL_render_ps2.c.o
+  [ 56%] Building C object CMakeFiles/SDL2.dir/src/render/psp/SDL_render_psp.c.o
+  [ 57%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendfillrect.c.o
+  [ 57%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendline.c.o
+  [ 57%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_blendpoint.c.o
+  [ 58%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_drawline.c.o
+  [ 58%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_drawpoint.c.o
+  [ 58%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_render_sw.c.o
+  [ 59%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_rotate.c.o
+  [ 59%] Building C object CMakeFiles/SDL2.dir/src/render/software/SDL_triangle.c.o
+  [ 59%] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm.c.o
+  [ 60%] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm_memory.c.o
+  [ 60%] Building C object CMakeFiles/SDL2.dir/src/render/vitagxm/SDL_render_vita_gxm_tools.c.o
+  [ 61%] Building C object CMakeFiles/SDL2.dir/src/sensor/SDL_sensor.c.o
+  [ 61%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_crc16.c.o
+  [ 61%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_crc32.c.o
+  [ 62%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_getenv.c.o
+  [ 62%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_iconv.c.o
+  [ 62%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_malloc.c.o
+  [ 63%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_mslibc.c.o
+  [ 63%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_qsort.c.o
+  [ 63%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_stdlib.c.o
+  [ 64%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_string.c.o
+  [ 64%] Building C object CMakeFiles/SDL2.dir/src/stdlib/SDL_strtokr.c.o
+  [ 64%] Building C object CMakeFiles/SDL2.dir/src/thread/SDL_thread.c.o
+  [ 65%] Building C object CMakeFiles/SDL2.dir/src/timer/SDL_timer.c.o
+  [ 65%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_RLEaccel.c.o
+  [ 66%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit.c.o
+  [ 66%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_0.c.o
+  [ 66%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_1.c.o
+  [ 67%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_A.c.o
+  [ 67%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_N.c.o
+  [ 67%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_auto.c.o
+  [ 68%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_copy.c.o
+  [ 68%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_blit_slow.c.o
+  [ 68%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_bmp.c.o
+  [ 69%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_clipboard.c.o
+  [ 69%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_egl.c.o
+  [ 70%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_fillrect.c.o
+  [ 70%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_pixels.c.o
+  [ 70%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_rect.c.o
+  [ 71%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_shape.c.o
+  [ 71%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_stretch.c.o
+  [ 71%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_surface.c.o
+  [ 72%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_video.c.o
+  [ 72%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_vulkan_utils.c.o
+  [ 72%] Building C object CMakeFiles/SDL2.dir/src/video/SDL_yuv.c.o
+  [ 73%] Building C object CMakeFiles/SDL2.dir/src/video/yuv2rgb/yuv_rgb.c.o
+  [ 73%] Building C object CMakeFiles/SDL2.dir/src/audio/dummy/SDL_dummyaudio.c.o
+  [ 73%] Building C object CMakeFiles/SDL2.dir/src/audio/disk/SDL_diskaudio.c.o
+  [ 74%] Building C object CMakeFiles/SDL2.dir/src/loadso/dlopen/SDL_sysloadso.c.o
+  [ 74%] Building C object CMakeFiles/SDL2.dir/src/joystick/virtual/SDL_virtualjoystick.c.o
+  [ 75%] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullevents.c.o
+  [ 75%] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullframebuffer.c.o
+  [ 75%] Building C object CMakeFiles/SDL2.dir/src/video/dummy/SDL_nullvideo.c.o
+  [ 76%] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenevents.c.o
+  [ 76%] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenframebuffer.c.o
+  [ 76%] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenopengles.c.o
+  [ 77%] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenvideo.c.o
+  [ 77%] Building C object CMakeFiles/SDL2.dir/src/video/offscreen/SDL_offscreenwindow.c.o
+  [ 77%] Building C object CMakeFiles/SDL2.dir/src/core/android/SDL_android.c.o
+  [ 78%] Building C object CMakeFiles/SDL2.dir/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c/sources/android/cpufeatures/cpu-features.c.o
+  [ 78%] Building C object CMakeFiles/SDL2.dir/src/misc/android/SDL_sysurl.c.o
+  [ 79%] Building C object CMakeFiles/SDL2.dir/src/audio/android/SDL_androidaudio.c.o
+  [ 79%] Building C object CMakeFiles/SDL2.dir/src/audio/openslES/SDL_openslES.c.o
+  [ 79%] Building C object CMakeFiles/SDL2.dir/src/audio/aaudio/SDL_aaudio.c.o
+  [ 80%] Building C object CMakeFiles/SDL2.dir/src/filesystem/android/SDL_sysfilesystem.c.o
+  [ 80%] Building C object CMakeFiles/SDL2.dir/src/haptic/android/SDL_syshaptic.c.o
+  [ 80%] Building CXX object CMakeFiles/SDL2.dir/src/hidapi/android/hid.cpp.o
+  [ 81%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_combined.c.o
+  [ 81%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_gamecube.c.o
+  [ 81%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_luna.c.o
+  [ 82%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_ps3.c.o
+  [ 82%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_ps4.c.o
+  [ 82%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_ps5.c.o
+  [ 83%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_rumble.c.o
+  [ 83%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_shield.c.o
+  [ 84%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_stadia.c.o
+  [ 84%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_steam.c.o
+  [ 84%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_switch.c.o
+  [ 85%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_wii.c.o
+  [ 85%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xbox360.c.o
+  [ 85%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xbox360w.c.o
+  [ 86%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapi_xboxone.c.o
+  [ 86%] Building C object CMakeFiles/SDL2.dir/src/joystick/hidapi/SDL_hidapijoystick.c.o
+  [ 86%] Building C object CMakeFiles/SDL2.dir/src/joystick/android/SDL_sysjoystick.c.o
+  [ 87%] Building C object CMakeFiles/SDL2.dir/src/joystick/steam/SDL_steamcontroller.c.o
+  [ 87%] Building C object CMakeFiles/SDL2.dir/src/power/android/SDL_syspower.c.o
+  [ 87%] Building C object CMakeFiles/SDL2.dir/src/locale/android/SDL_syslocale.c.o
+  [ 88%] Building C object CMakeFiles/SDL2.dir/src/timer/unix/SDL_systimer.c.o
+  [ 88%] Building C object CMakeFiles/SDL2.dir/src/sensor/android/SDL_androidsensor.c.o
+  [ 89%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidclipboard.c.o
+  [ 89%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidevents.c.o
+  [ 89%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidgl.c.o
+  [ 90%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidkeyboard.c.o
+  [ 90%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidmessagebox.c.o
+  [ 90%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidmouse.c.o
+  [ 91%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidtouch.c.o
+  [ 91%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidvideo.c.o
+  [ 91%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidvulkan.c.o
+  [ 92%] Building C object CMakeFiles/SDL2.dir/src/video/android/SDL_androidwindow.c.o
+  [ 92%] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_systhread.c.o
+  [ 93%] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_sysmutex.c.o
+  [ 93%] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_syscond.c.o
+  [ 93%] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_systls.c.o
+  [ 94%] Building C object CMakeFiles/SDL2.dir/src/thread/pthread/SDL_syssem.c.o
+  [ 94%] Linking CXX shared library libSDL2.so
+  [ 94%] Built target SDL2
+  [ 94%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_assert.c.o
+  [ 95%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_common.c.o
+  [ 95%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_compare.c.o
+  [ 95%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_crc32.c.o
+  [ 96%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_font.c.o
+  [ 96%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_fuzzer.c.o
+  [ 96%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_harness.c.o
+  [ 97%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_imageBlit.c.o
+  [ 97%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_imageBlitBlend.c.o
+  [ 98%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_imageFace.c.o
+  [ 98%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_imagePrimitives.c.o
+  [ 98%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_imagePrimitivesBlend.c.o
+  [ 99%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_log.c.o
+  [ 99%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_md5.c.o
+  [ 99%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_memory.c.o
+  [100%] Building C object CMakeFiles/SDL2_test.dir/src/test/SDL_test_random.c.o
+  [100%] Linking C static library libSDL2_test.a
+  [100%] Built target SDL2_test
+  Install the project...
+  -- Install configuration: "Release"
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/libSDL2.so
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/libSDL2main.a
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/libSDL2_test.a
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2Targets.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2Targets-release.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/share/ndk-modules/SDL2/Android.mk
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2mainTargets.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2mainTargets-release.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/share/ndk-modules/SDL2main/Android.mk
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2testTargets.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2testTargets-release.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/share/ndk-modules/SDL2test/Android.mk
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2Config.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/cmake/SDL2/SDL2ConfigVersion.cmake
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_assert.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_atomic.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_audio.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_bits.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_blendmode.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_clipboard.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_copying.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_cpuinfo.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_egl.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_endian.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_error.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_events.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_filesystem.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_gamecontroller.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_gesture.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_guid.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_haptic.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_hidapi.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_hints.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_joystick.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_keyboard.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_keycode.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_loadso.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_locale.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_log.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_main.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_messagebox.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_metal.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_misc.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_mouse.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_mutex.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_name.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengl.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengl_glext.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengles.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengles2.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengles2_gl2.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengles2_gl2ext.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengles2_gl2platform.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_opengles2_khrplatform.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_pixels.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_platform.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_power.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_quit.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_rect.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_render.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_rwops.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_scancode.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_sensor.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_shape.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_stdinc.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_surface.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_system.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_syswm.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_assert.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_common.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_compare.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_crc32.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_font.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_fuzzer.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_harness.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_images.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_log.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_md5.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_memory.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_test_random.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_thread.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_timer.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_touch.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_types.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_version.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_video.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_vulkan.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/begin_code.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/close_code.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_revision.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/include/SDL2/SDL_config.h
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/share/licenses/SDL2/LICENSE.txt
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/pkgconfig/sdl2.pc
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/bin/sdl2-config
+  -- Installing: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/share/aclocal/sdl2.m4
+  cargo:root=/home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out
+  cargo:rustc-link-search=/home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib64
+  cargo:rustc-link-search=/home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib
+  cargo:include=/home/runner/.cargo/git/checkouts/rust-sdl2-ea3c374813cf7148/b67f98f/sdl2-sys/SDL/include
+  cargo:rustc-flags=-l SDL2
+
+  --- stderr
+  CMake Deprecation Warning at CMakeLists.txt:5 (cmake_minimum_required):
+    Compatibility with CMake < 3.10 will be removed from a future version of
+    CMake.
+
+    Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+    to tell CMake that the project requires at least <min> but has been updated
+    to work with policies introduced by <max> or earlier.
+
+
+  CMake Deprecation Warning at CMakeLists.txt:3147 (cmake_minimum_required):
+    Compatibility with CMake < 3.10 will be removed from a future version of
+    CMake.
+
+    Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+    to tell CMake that the project requires at least <min> but has been updated
+    to work with policies introduced by <max> or earlier.
+
+
+  CMake Warning:
+    Manually-specified variables were not used by the project:
+
+      CMAKE_ASM_COMPILER
+      CMAKE_ASM_FLAGS
+      CMAKE_CONFIGURATION_TYPES
+
+
+
+  thread 'main' (5511) panicked at /home/runner/.cargo/git/checkouts/rust-sdl2-ea3c374813cf7148/b67f98f/sdl2-sys/build.rs:475:13:
+  Failed to copy SDL2 dynamic library from /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/sdl2-sys/1d40da8903ebcd8a/out/lib/libSDL2.so to /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/deps/libSDL2.so
+  note: run with `RUST_BACKTRACE=1` environment variable to display a backtrace
+[1m[33mwarning[0m: build failed, waiting for other jobs to finish...
+[1m[33mwarning[0m[1m: unused dependency `cmake`[0m
+  [1m[94m--> [0mCargo.toml:88:1
+   [1m[94m|[0m
+[1m[94m88[0m [1m[94m|[0m cmake = { workspace = true }
+   [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `cargo::unused_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the dependency on `cmake`
+[1m[33mwarning[0m[1m: unused dependency `gl_generator`[0m
+  [1m[94m--> [0mCargo.toml:89:1
+   [1m[94m|[0m
+[1m[94m89[0m [1m[94m|[0m gl_generator = { workspace = true }
+   [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+[1m[96mhelp[0m: consider removing the dependency on `gl_generator`
+[1m[33mwarning[0m: `touchHLE` (manifest) generated 2 warnings
+note: If the build failed due to a missing target, you can run this command:
+note: 
+note:     rustup target install aarch64-linux-android
+
+> Task :app:buildCargoNdkRelease FAILED
+[Incubating] Problems report is available at: file:///home/runner/work/touchHLEminus/touchHLEminus/android/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:buildCargoNdkRelease'.
+> Process 'command 'cargo'' finished with non-zero exit value 101
+
+* Try:
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.tasks.TaskExecutionException: Execution failed for task ':app:buildCargoNdkRelease'.
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.lambda$executeIfValid$1(ExecuteActionsTaskExecuter.java:130)
+	at org.gradle.internal.Try$Failure.ifSuccessfulOrElse(Try.java:293)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:128)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+Caused by: org.gradle.process.internal.ExecException: Process 'command 'cargo'' finished with non-zero exit value 101
+	at org.gradle.process.internal.DefaultExecHandle$ExecResultImpl.assertNormalExitValue(DefaultExecHandle.java:442)
+	at org.gradle.process.internal.DefaultExecAction.execute(DefaultExecAction.java:38)
+	at org.gradle.process.internal.DefaultExecActionFactory.exec(DefaultExecActionFactory.java:202)
+	at org.gradle.api.internal.DeprecatedProcessOperations.exec(DeprecatedProcessOperations.java:74)
+	at org.gradle.api.internal.project.DefaultProject.exec(DefaultProject.java:1284)
+	at org.gradle.api.Project$exec$2.call(Unknown Source)
+	at org.gradle.internal.classpath.intercept.DefaultCallSiteDecorator$DecoratingCallSite.lambda$call$0(DefaultCallSiteDecorator.java:224)
+	at org.gradle.internal.instrumentation.api.groovybytecode.InvocationImpl.callNext(InvocationImpl.java:63)
+	at org.gradle.internal.classpath.Instrumented$RuntimeExecInterceptor.intercept(Instrumented.java:667)
+	at org.gradle.internal.classpath.intercept.DefaultCallSiteDecorator$DecoratingCallSite.call(DefaultCallSiteDecorator.java:223)
+	at com.github.willir.rust.CargoNdkBuildTask.buildTarget(CargoNdkBuildTask.groovy:75)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at com.github.willir.rust.CargoNdkBuildTask.buildRust(CargoNdkBuildTask.groovy:36)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at org.gradle.internal.reflect.JavaMethod.invoke(JavaMethod.java:125)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.doExecute(StandardTaskAction.java:58)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:51)
+	at org.gradle.api.internal.project.taskfactory.StandardTaskAction.execute(StandardTaskAction.java:29)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$3.run(TaskExecution.java:244)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeAction(TaskExecution.java:229)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeActions(TaskExecution.java:212)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.executeWithPreviousOutputFiles(TaskExecution.java:195)
+	at org.gradle.api.internal.tasks.execution.TaskExecution.execute(TaskExecution.java:162)
+	at org.gradle.internal.execution.steps.ExecuteStep.executeInternal(ExecuteStep.java:105)
+	at org.gradle.internal.execution.steps.ExecuteStep.access$000(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:59)
+	at org.gradle.internal.execution.steps.ExecuteStep$1.call(ExecuteStep.java:56)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:56)
+	at org.gradle.internal.execution.steps.ExecuteStep.execute(ExecuteStep.java:44)
+	at org.gradle.internal.execution.steps.CancelExecutionStep.execute(CancelExecutionStep.java:42)
+	at org.gradle.internal.execution.steps.TimeoutStep.executeWithoutTimeout(TimeoutStep.java:75)
+	at org.gradle.internal.execution.steps.TimeoutStep.execute(TimeoutStep.java:55)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:50)
+	at org.gradle.internal.execution.steps.PreCreateOutputParentsStep.execute(PreCreateOutputParentsStep.java:28)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:67)
+	at org.gradle.internal.execution.steps.RemovePreviousOutputsStep.execute(RemovePreviousOutputsStep.java:37)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:61)
+	at org.gradle.internal.execution.steps.BroadcastChangingOutputsStep.execute(BroadcastChangingOutputsStep.java:26)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:69)
+	at org.gradle.internal.execution.steps.CaptureOutputsAfterExecutionStep.execute(CaptureOutputsAfterExecutionStep.java:46)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:40)
+	at org.gradle.internal.execution.steps.ResolveInputChangesStep.execute(ResolveInputChangesStep.java:29)
+	at org.gradle.internal.execution.steps.BuildCacheStep.executeWithoutCache(BuildCacheStep.java:189)
+	at org.gradle.internal.execution.steps.BuildCacheStep.lambda$execute$1(BuildCacheStep.java:75)
+	at org.gradle.internal.Either$Right.fold(Either.java:175)
+	at org.gradle.internal.execution.caching.CachingState.fold(CachingState.java:62)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:73)
+	at org.gradle.internal.execution.steps.BuildCacheStep.execute(BuildCacheStep.java:48)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:46)
+	at org.gradle.internal.execution.steps.StoreExecutionStateStep.execute(StoreExecutionStateStep.java:35)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.executeBecause(SkipUpToDateStep.java:75)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.lambda$execute$2(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:53)
+	at org.gradle.internal.execution.steps.SkipUpToDateStep.execute(SkipUpToDateStep.java:35)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:37)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsFinishedStep.execute(MarkSnapshottingInputsFinishedStep.java:27)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:49)
+	at org.gradle.internal.execution.steps.ResolveIncrementalCachingStateStep.executeDelegate(ResolveIncrementalCachingStateStep.java:27)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:71)
+	at org.gradle.internal.execution.steps.AbstractResolveCachingStateStep.execute(AbstractResolveCachingStateStep.java:39)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:65)
+	at org.gradle.internal.execution.steps.ResolveChangesStep.execute(ResolveChangesStep.java:36)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:107)
+	at org.gradle.internal.execution.steps.ValidateStep.execute(ValidateStep.java:56)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:64)
+	at org.gradle.internal.execution.steps.AbstractCaptureStateBeforeExecutionStep.execute(AbstractCaptureStateBeforeExecutionStep.java:43)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.executeWithNonEmptySources(AbstractSkipEmptyWorkStep.java:125)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:56)
+	at org.gradle.internal.execution.steps.AbstractSkipEmptyWorkStep.execute(AbstractSkipEmptyWorkStep.java:36)
+	at org.gradle.internal.execution.steps.legacy.MarkSnapshottingInputsStartedStep.execute(MarkSnapshottingInputsStartedStep.java:38)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:36)
+	at org.gradle.internal.execution.steps.LoadPreviousExecutionStateStep.execute(LoadPreviousExecutionStateStep.java:23)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:75)
+	at org.gradle.internal.execution.steps.HandleStaleOutputsStep.execute(HandleStaleOutputsStep.java:41)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.lambda$execute$0(AssignMutableWorkspaceStep.java:35)
+	at org.gradle.api.internal.tasks.execution.TaskExecution$4.withWorkspace(TaskExecution.java:289)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:31)
+	at org.gradle.internal.execution.steps.AssignMutableWorkspaceStep.execute(AssignMutableWorkspaceStep.java:22)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:40)
+	at org.gradle.internal.execution.steps.ChoosePipelineStep.execute(ChoosePipelineStep.java:23)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.lambda$execute$2(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:67)
+	at org.gradle.internal.execution.steps.ExecuteWorkBuildOperationFiringStep.execute(ExecuteWorkBuildOperationFiringStep.java:39)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:46)
+	at org.gradle.internal.execution.steps.IdentityCacheStep.execute(IdentityCacheStep.java:34)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:48)
+	at org.gradle.internal.execution.steps.IdentifyStep.execute(IdentifyStep.java:35)
+	at org.gradle.internal.execution.impl.DefaultExecutionEngine$1.execute(DefaultExecutionEngine.java:61)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.executeIfValid(ExecuteActionsTaskExecuter.java:127)
+	at org.gradle.api.internal.tasks.execution.ExecuteActionsTaskExecuter.execute(ExecuteActionsTaskExecuter.java:116)
+	at org.gradle.api.internal.tasks.execution.FinalizePropertiesTaskExecuter.execute(FinalizePropertiesTaskExecuter.java:46)
+	at org.gradle.api.internal.tasks.execution.ResolveTaskExecutionModeExecuter.execute(ResolveTaskExecutionModeExecuter.java:51)
+	at org.gradle.api.internal.tasks.execution.SkipTaskWithNoActionsExecuter.execute(SkipTaskWithNoActionsExecuter.java:57)
+	at org.gradle.api.internal.tasks.execution.SkipOnlyIfTaskExecuter.execute(SkipOnlyIfTaskExecuter.java:74)
+	at org.gradle.api.internal.tasks.execution.CatchExceptionTaskExecuter.execute(CatchExceptionTaskExecuter.java:36)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.executeTask(EventFiringTaskExecuter.java:77)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:55)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter$1.call(EventFiringTaskExecuter.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.api.internal.tasks.execution.EventFiringTaskExecuter.execute(EventFiringTaskExecuter.java:52)
+	at org.gradle.execution.plan.LocalTaskNodeExecutor.execute(LocalTaskNodeExecutor.java:42)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:331)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$InvokeNodeExecutorsAction.execute(DefaultTaskExecutionGraph.java:318)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.lambda$execute$0(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.internal.operations.CurrentBuildOperationRef.with(CurrentBuildOperationRef.java:85)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:314)
+	at org.gradle.execution.taskgraph.DefaultTaskExecutionGraph$BuildOperationAwareExecutionAction.execute(DefaultTaskExecutionGraph.java:303)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.execute(DefaultPlanExecutor.java:459)
+	at org.gradle.execution.plan.DefaultPlanExecutor$ExecutorWorker.run(DefaultPlanExecutor.java:376)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 9.0.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/8.11.1/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 1m 6s
+20 actionable tasks: 5 executed, 15 up-to-date

@@ -1,0 +1,2 @@
+sdk.dir=/usr/local/lib/android/sdk
+ndk.dir=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c

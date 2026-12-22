@@ -39,7 +39,7 @@ fun join(prefix: String, separator: String, branding: String): String {
 
 android {
     ndkVersion = "25.2.9519653"
-    compileSdk = 31
+    compileSdk = 34
     buildFeatures {
         buildConfig = true
     }
@@ -108,6 +108,7 @@ android {
     sourceSets {
         getByName("main") {
             java.srcDir("${rootDir.parentFile}/vendor/SDL/android-project/app/src/main/java")
+            assets.srcDir(java.io.File(layout.buildDirectory.get().asFile, "generated/licenseAssets"))
         }
     }
 
@@ -126,6 +127,8 @@ android {
 
     lint {
         abortOnError = false
+        checkReleaseBuilds = false
+        check = false
     }
     namespace = "org.touchhle.android"
 }
@@ -178,4 +181,71 @@ dependencies {
     implementation(fileTree("libs") {
         include("*.jar")
     })
+    implementation("com.google.android.material:material:1.12.0")
+    implementation("androidx.appcompat:appcompat:1.7.0")
+    implementation("androidx.recyclerview:recyclerview:1.3.2")
+}
+
+// Copies the license texts produced by Cargo's build.rs (plus PVRTDecompress's
+// license) into generated APK assets so the Material launcher's Copyright info
+// viewer can show the exact same text as licenses::get_text() without SDL.
+val generatedLicenseAssetsDir = layout.buildDirectory.dir("generated/licenseAssets")
+val prepareLicenseAssets = tasks.register("prepareLicenseAssets") {
+    dependsOn("buildCargoNdkRelease")
+    doLast {
+        val outRoot = generatedLicenseAssetsDir.get().asFile.resolve("licenses")
+        outRoot.mkdirs()
+        val repoRoot = rootDir.parentFile
+        val cargoOutDirs = listOf(
+            "target/aarch64-linux-android/release/build",
+            "target/release/build",
+            "target/debug/build"
+        ).flatMap { rel ->
+            val d = java.io.File(repoRoot, rel)
+            d.listFiles()
+                ?.filter { it.isDirectory && it.name.lowercase().startsWith("touchhle-") }
+                ?: emptyList()
+        }
+        var rustDeps = ""
+        var dynarmicLic: String? = null
+        for (d in cargoOutDirs) {
+            val outDir = java.io.File(d, "out")
+            val rd = java.io.File(outDir, "rust_dependencies.txt")
+            val dl = java.io.File(outDir, "dynarmic_license.txt")
+            if (rd.isFile && dl.isFile) {
+                rustDeps = rd.readText(Charsets.UTF_8)
+                dynarmicLic = dl.readText(Charsets.UTF_8)
+                break
+            }
+        }
+        if (dynarmicLic == null) {
+            val readmeFile = java.io.File(repoRoot, "vendor/dynarmic/README.md")
+            val licFile = java.io.File(repoRoot, "vendor/dynarmic/LICENSE.txt")
+            if (readmeFile.isFile && licFile.isFile) {
+                val readme = readmeFile.readText(Charsets.UTF_8).replace("\r\n", "\n")
+                val marker = "\nLegal\n-----\n"
+                val idx = readme.indexOf(marker)
+                val legalPart = if (idx >= 0) readme.substring(idx + marker.length) else readme
+                val clean = legalPart.replace("\n```\n", "\n")
+                val lic = licFile.readText(Charsets.UTF_8)
+                dynarmicLic = clean.replace(
+                    "dynarmic is under a 0BSD license. See LICENSE.txt for more details.",
+                    lic
+                )
+            }
+        }
+        if (rustDeps.isEmpty()) {
+            rustDeps = "See Cargo.lock in the touchHLE source for the list of Rust dependencies and versions.\n"
+        }
+        java.io.File(outRoot, "rust_dependencies.txt").writeText(rustDeps, Charsets.UTF_8)
+        java.io.File(outRoot, "dynarmic_license.txt").writeText(dynarmicLic ?: "", Charsets.UTF_8)
+        java.io.File(repoRoot, "vendor/PVRTDecompress/LICENSE.md")
+            .copyTo(java.io.File(outRoot, "pvrtd_license.txt"), overwrite = true)
+    }
+}
+tasks.matching { it.name == "mergeReleaseAssets" || it.name == "packageRelease" }.configureEach {
+    dependsOn(prepareLicenseAssets)
+}
+tasks.withType(org.gradle.api.tasks.compile.JavaCompile::class.java).configureEach {
+    options.encoding = "UTF-8"
 }

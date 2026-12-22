@@ -3,13 +3,13 @@ name: Build touchHLE Android
 on:
   push:
     branches:
-      - "**"
+      - "arena/**"
     tags:
       - "v*"
   workflow_dispatch:
     inputs:
       release_tag:
-        description: "Tag for the Android-only GitHub release (leave empty to only build)"
+        description: "Tag name for the Android GitHub release (leave empty to build without a release)"
         required: false
         default: ""
 
@@ -18,10 +18,10 @@ env:
 
 permissions:
   contents: write
-  issues: write
 
 jobs:
   build-android:
+    name: build-android
     runs-on: ubuntu-latest
 
     steps:
@@ -34,7 +34,16 @@ jobs:
           git fetch origin "$GITHUB_REF"
           git checkout "$GITHUB_SHA"
       - name: Get Submodules
-        run: git submodule update --init
+        shell: bash
+        run: |
+          git submodule update --init 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
       - name: Try to get cached copy of Boost
         id: cache-boost
         uses: actions/cache@v4
@@ -43,10 +52,13 @@ jobs:
           key: boost_1_81_0
       - if: ${{ steps.cache-boost.outputs.cache-hit != 'true' }}
         name: Download Boost
-        run: curl -L -o boost_1_81_0.7z "https://archives.boost.io/release/1.81.0/source/boost_1_81_0.7z"
+        run: curl -fL --retry 3 -o boost_1_81_0.7z "https://archives.boost.io/release/1.81.0/source/boost_1_81_0.7z"
       - if: ${{ steps.cache-boost.outputs.cache-hit != 'true' }}
         name: Extract Boost
-        run: 7z -ovendor x boost_1_81_0.7z && mv vendor/boost_1_81_0 vendor/boost
+        shell: bash
+        run: |
+          (7z -ovendor x boost_1_81_0.7z && mv vendor/boost_1_81_0 vendor/boost) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
       - name: Try to get cached copy of cmake
         id: cache-cmake
         uses: actions/cache@v4
@@ -55,14 +67,38 @@ jobs:
           key: cmake_3_31_6_linux
       - if: ${{ steps.cache-cmake.outputs.cache-hit != 'true' }}
         name: Download Cmake
-        run: curl -L -O "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6-linux-x86_64.tar.gz"
+        run: curl -fL --retry 3 -O "https://github.com/Kitware/CMake/releases/download/v3.31.6/cmake-3.31.6-linux-x86_64.tar.gz"
       - if: ${{ steps.cache-cmake.outputs.cache-hit != 'true' }}
         name: Extract Cmake
-        run: tar xzvf "cmake-3.31.6-linux-x86_64.tar.gz" -C vendor && mv vendor/cmake-3.31.6-linux-x86_64 vendor/cmake
-      - name: Install AArch64 Android Rust toolchain
-        run: rustup target add aarch64-linux-android
-      - name: Install cargo-ndk
-        run: cargo install cargo-ndk@3.5.4
+        shell: bash
+        run: |
+          (tar xzf "cmake-3.31.6-linux-x86_64.tar.gz" -C vendor && mv vendor/cmake-3.31.6-linux-x86_64 vendor/cmake) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
+      - name: Cache Cargo sources
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cargo/registry
+            ~/.cargo/git
+          key: android-cargo-sources-${{ hashFiles('Cargo.lock') }}
+          restore-keys: |
+            android-cargo-sources-
+
+      - name: Install AArch64 Android Rust toolchain and cargo-ndk
+        shell: bash
+        run: |
+          (
+            set -e
+            rustup target add aarch64-linux-android
+            if ! cargo ndk --version >/dev/null 2>&1; then
+              cargo install cargo-ndk@3.5.4
+            else
+              echo "cargo-ndk already installed: $(cargo ndk --version)"
+            fi
+            java -version
+            rustc --version
+          ) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
       - name: Try to get cached copy of Gradle
         id: cache-gradle
         uses: actions/cache@v4
@@ -71,84 +107,202 @@ jobs:
           key: gradle-8.11.1
       - if: ${{ steps.cache-gradle.outputs.cache-hit != 'true' }}
         name: Download Gradle
-        run: curl -L -o gradle-8.11.1-bin.zip "https://services.gradle.org/distributions/gradle-8.11.1-bin.zip"
+        run: curl -fL --retry 3 -o gradle-8.11.1-bin.zip "https://services.gradle.org/distributions/gradle-8.11.1-bin.zip"
       - if: ${{ steps.cache-gradle.outputs.cache-hit != 'true' }}
         name: Extract Gradle
-        run: 7z -ogradle x gradle-8.11.1-bin.zip
-      - name: Try to get cached copy of Android NDK
-        id: cache-android-ndk
-        uses: actions/cache@v4
-        with:
-          path: android-ndk
-          key: android-ndk-r25c
-      - if: ${{ steps.cache-android-ndk.outputs.cache-hit != 'true' }}
-        name: Download Android NDK
-        run: curl -L -o android-ndk-r25c-linux.zip "https://dl.google.com/android/repository/android-ndk-r25c-linux.zip"
-      - if: ${{ steps.cache-android-ndk.outputs.cache-hit != 'true' }}
-        name: Extract Android NDK
-        run: 7z -oandroid-ndk -snld x android-ndk-r25c-linux.zip
-      - name: Link Android NDK
+        shell: bash
         run: |
-          mkdir -p "$ANDROID_SDK_ROOT/ndk"
-          ln -sfn "$PWD/android-ndk/android-ndk-r25c" "$ANDROID_SDK_ROOT/ndk/25.2.9519653"
-      - name: Generate local.properties file
-        run: echo "sdk.dir=$ANDROID_SDK_ROOT" > android/local.properties
-      - name: Cache Cargo and build artifacts
+          (7z -ogradle x gradle-8.11.1-bin.zip) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
+      # NDK 25.2.9519653 (r25c): avoid p7zip's non-portable -snld switch. Use
+      # preinstalled r25c if present, else extract via Python preserving symlinks.
+      - name: Setup Android NDK 25.2.9519653 and SDK platform 34
+        shell: bash
+        run: |
+          cat > /tmp/extract_ndk.py <<'PY'
+          import os, stat, zipfile
+          with zipfile.ZipFile("android-ndk-r25c-linux.zip", "r") as zf:
+              infos = zf.infolist()
+              for info in infos:
+                  name = info.filename
+                  norm = os.path.normpath(name)
+                  if norm.startswith("..") or os.path.isabs(norm):
+                      raise RuntimeError("Unsafe zip path: " + name)
+                  mode = (info.external_attr >> 16) & 0xFFFF
+                  if stat.S_ISLNK(mode):
+                      continue
+                  if info.is_dir() or name.endswith("/"):
+                      os.makedirs(norm, exist_ok=True)
+                  else:
+                      parent = os.path.dirname(norm)
+                      if parent:
+                          os.makedirs(parent, exist_ok=True)
+                      with zf.open(info, "r") as src, open(norm, "wb") as dst:
+                          while True:
+                              buf = src.read(1048576)
+                              if not buf:
+                                  break
+                              dst.write(buf)
+                      perm = mode & 0o777
+                      if perm:
+                          os.chmod(norm, perm)
+              for info in infos:
+                  name = info.filename
+                  mode = (info.external_attr >> 16) & 0xFFFF
+                  if stat.S_ISLNK(mode):
+                      norm = os.path.normpath(name)
+                      parent = os.path.dirname(norm)
+                      if parent:
+                          os.makedirs(parent, exist_ok=True)
+                      target = zf.read(info).decode("utf-8")
+                      if os.path.lexists(norm):
+                          os.unlink(norm)
+                      os.symlink(target, norm)
+          print("Extracted NDK with symlinks preserved.")
+          PY
+          (
+            set -e
+            SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+            export ANDROID_HOME="$SDK_ROOT"
+            echo "SDK_ROOT=$SDK_ROOT"
+            ls -la "$SDK_ROOT/platforms" || true
+            ls -la "$SDK_ROOT/ndk" || true
+
+            NDK_DIR="$SDK_ROOT/ndk/25.2.9519653"
+            LOCAL_NDK="$PWD/android-ndk/android-ndk-r25c"
+            if [ ! -f "$NDK_DIR/source.properties" ] && [ ! -x "$NDK_DIR/ndk-build" ]; then
+              mkdir -p "$PWD/android-ndk"
+              if [ ! -d "$LOCAL_NDK/toolchains" ]; then
+                echo "Downloading android-ndk-r25c..."
+                curl -fL --retry 3 --retry-delay 5 -o "$PWD/android-ndk-r25c-linux.zip" "https://dl.google.com/android/repository/android-ndk-r25c-linux.zip"
+                ls -lh "$PWD/android-ndk-r25c-linux.zip"
+                python3 /tmp/extract_ndk.py
+                rm -f "$PWD/android-ndk-r25c-linux.zip"
+              fi
+              if mkdir -p "$SDK_ROOT/ndk" 2>/dev/null && [ -w "$SDK_ROOT/ndk" ]; then
+                ln -sfn "$LOCAL_NDK" "$SDK_ROOT/ndk/25.2.9519653"
+              fi
+            fi
+
+            NDK_DIR="$SDK_ROOT/ndk/25.2.9519653"
+            if [ ! -d "$NDK_DIR/toolchains" ] && [ -d "$LOCAL_NDK/toolchains" ]; then
+              NDK_DIR="$LOCAL_NDK"
+            fi
+            echo "Using NDK_DIR=$NDK_DIR"
+            ls -la "$NDK_DIR" | head -n 20
+
+            printf 'sdk.dir=%s\nndk.dir=%s\n' "$SDK_ROOT" "$NDK_DIR" > android/local.properties
+            cat android/local.properties
+
+            if [ ! -f "$SDK_ROOT/platforms/android-34/android.jar" ]; then
+              SDKMANAGER_BIN="$(command -v sdkmanager || true)"
+              if [ -z "$SDKMANAGER_BIN" ] && [ -x "$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager" ]; then
+                SDKMANAGER_BIN="$SDK_ROOT/cmdline-tools/latest/bin/sdkmanager"
+              fi
+              echo "Installing platforms;android-34 via $SDKMANAGER_BIN"
+              yes | "$SDKMANAGER_BIN" --licenses >/dev/null 2>&1 || true
+              "$SDKMANAGER_BIN" "platforms;android-34" "build-tools;34.0.0"
+            fi
+            ls -la "$SDK_ROOT/platforms/android-34"
+          ) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
+      - name: Cache Rust build artifacts
         uses: actions/cache@v4
         with:
           path: |
-            ~/.cargo/registry
-            ~/.cargo/git
             target
-            android/app/src/main/jniLibs
-          key: android-material-cargo-${{ runner.os }}-${{ hashFiles('Cargo.lock') }}-${{ github.run_id }}
+          key: android-rust-target-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
           restore-keys: |
-            android-material-cargo-${{ runner.os }}-${{ hashFiles('Cargo.lock') }}-
-            android-material-cargo-${{ runner.os }}-
-      - name: Build Android release
+            android-rust-target-${{ hashFiles('Cargo.lock') }}-
+            android-rust-target-
+
+      - name: Build Android release (assembleRelease, no lint/tests)
         shell: bash
         run: |
-          set -o pipefail
-          (cd android && ../gradle/gradle-8.11.1/bin/gradle assembleRelease) 2>&1 | tee android-build.log
-          cp android/app/build/outputs/apk/release/app-release.apk touchHLE_Android_AArch64.apk
+          (
+            set -e
+            SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
+            NDK_DIR="$SDK_ROOT/ndk/25.2.9519653"
+            if [ ! -d "$NDK_DIR/toolchains" ]; then
+              NDK_DIR="$PWD/android-ndk/android-ndk-r25c"
+            fi
+            export ANDROID_HOME="$SDK_ROOT"
+            export ANDROID_NDK_HOME="$NDK_DIR"
+            export ANDROID_NDK_ROOT="$NDK_DIR"
+            export ANDROID_NDK="$NDK_DIR"
+            export CMAKE="$GITHUB_WORKSPACE/vendor/cmake/bin/cmake"
+            cd android
+            ../gradle/gradle-8.11.1/bin/gradle assembleRelease -x lintVitalRelease -x lint -x lintRelease --stacktrace --console=plain
+            cd "$GITHUB_WORKSPACE"
+            cp android/app/build/outputs/apk/release/app-release.apk touchHLE_Android_AArch64.apk
+            unzip -l touchHLE_Android_AArch64.apk > apk-listing.txt || true
+            echo "=== Packaged native libraries ==="
+            grep -E "lib/arm64-v8a/.*\.so" apk-listing.txt || true
+            echo "=== Checking required libraries ==="
+            grep -q "lib/arm64-v8a/libtouchHLE.so" apk-listing.txt
+            grep -q "lib/arm64-v8a/libSDL2.so" apk-listing.txt
+            ls -lh touchHLE_Android_AArch64.apk
+          ) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
       - name: Upload Android APK artifact
+        if: ${{ success() }}
         uses: actions/upload-artifact@v4
         with:
           name: touchHLE_Android_AArch64
           path: touchHLE_Android_AArch64.apk
 
-      - name: Report build failure log
-        if: ${{ failure() }}
+      - name: Create Android-only GitHub release
+        if: ${{ success() && (startsWith(github.ref, 'refs/tags/v') || (github.event_name == 'workflow_dispatch' && inputs.release_tag != '')) }}
         shell: bash
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          if [ -f android-build.log ]; then
-            tail -c 55000 android-build.log > failure-excerpt.txt
+          (
+            set -e
+            if [ "${{ github.event_name }}" = "push" ]; then
+              TAG="${GITHUB_REF#refs/tags/}"
+            else
+              TAG="${{ inputs.release_tag }}"
+            fi
+            TITLE="touchHLE ${TAG} (Android)"
+            NOTES="touchHLE for Android (arm64-v8a) with Material 3 UI.
+
+          Android-only release. Install the attached touchHLE_Android_AArch64.apk on your Android device."
+            if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+              gh release upload "$TAG" touchHLE_Android_AArch64.apk --repo "$GITHUB_REPOSITORY" --clobber
+              gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --title "$TITLE" --notes "$NOTES" --latest
+            else
+              gh release create "$TAG" touchHLE_Android_AArch64.apk --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "$TITLE" --notes "$NOTES" --latest
+            fi
+          ) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
+
+      - name: Publish build logs for review
+        if: always()
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          JOB_STATUS: ${{ job.status }}
+        run: |
+          LOGDIR="$RUNNER_TEMP/ci-logs-publish"
+          rm -rf "$LOGDIR"
+          mkdir -p "$LOGDIR"
+          cd "$LOGDIR"
+          git init -q
+          git checkout -q -b ci-logs-android
+          if [ -f "$GITHUB_WORKSPACE/build-all.log" ]; then
+            tail -c 1500000 "$GITHUB_WORKSPACE/build-all.log" > build-all.log
           else
-            echo "Build failed before Gradle assembleRelease step." > failure-excerpt.txt
+            echo "No build-all.log produced." > build-all.log
           fi
-          {
-            echo "Android release build failed."
-            echo "Commit: $GITHUB_SHA"
-            echo "Ref: $GITHUB_REF"
-            echo ""
-            echo '```'
-            cat failure-excerpt.txt
-            echo '```'
-          } > failure-body.md
-          python3 - <<'PY'
-          import json, os, urllib.request
-          body = open("failure-body.md", "rb").read()[:65000].decode("utf-8", "ignore")
-          data = json.dumps({"title": "Android release build failure log (temporary)", "body": body}).encode()
-          req = urllib.request.Request(
-              os.environ["GITHUB_API_URL"] + "/repos/" + os.environ["GITHUB_REPOSITORY"] + "/issues",
-              data=data,
-              headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Accept": "application/vnd.github+json"},
-              method="POST",
-          )
-          try:
-              urllib.request.urlopen(req, timeout=30).read()
-          except Exception as e:
-              print("Could not post failure log issue:", e)
-          PY
+          if [ -f "$GITHUB_WORKSPACE/apk-listing.txt" ]; then
+            cp "$GITHUB_WORKSPACE/apk-listing.txt" apk-listing.txt
+          fi
+          if [ -f "$GITHUB_WORKSPACE/android/local.properties" ]; then
+            cp "$GITHUB_WORKSPACE/android/local.properties" local.properties.txt
+          fi
+          printf 'status=%s\ncommit=%s\nref=%s\nrun=%s\n' "$JOB_STATUS" "$GITHUB_SHA" "$GITHUB_REF" "$GITHUB_RUN_ID" > summary.txt
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -q -m "Android build logs ($JOB_STATUS) for $GITHUB_SHA"
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-android

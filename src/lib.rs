@@ -67,8 +67,8 @@ pub use touchHLE_version::*;
 #[cfg(target_os = "android")]
 #[no_mangle]
 pub extern "C" fn SDL_main(
-    _argc: std::ffi::c_int,
-    _argv: *const *const std::ffi::c_char,
+    argc: std::ffi::c_int,
+    argv: *const *const std::ffi::c_char,
 ) -> std::ffi::c_int {
     // Rust's default panic handler prints to stderr, but on Android that just
     // gets discarded, so we set a custom hook to make debugging easier.
@@ -87,8 +87,25 @@ pub extern "C" fn SDL_main(
         }
     }));
 
-    // Empty args: brings up app picker.
-    match main([String::new()].into_iter()) {
+    // Forward argv from SDL (which receives getArguments() from EmulatorActivity):
+    // argv[0] is "app_process", followed by the bundle path and quick option flags.
+    // With an empty argv we still provide a dummy argv[0] so main() skips it cleanly
+    // and opens the classic app picker as a fallback.
+    let mut args: Vec<String> = Vec::new();
+    if argc > 0 && !argv.is_null() {
+        for i in 0..(argc as usize) {
+            unsafe {
+                let ptr = *argv.add(i);
+                if !ptr.is_null() {
+                    args.push(std::ffi::CStr::from_ptr(ptr).to_string_lossy().into_owned());
+                }
+            }
+        }
+    }
+    if args.is_empty() {
+        args.push(String::from("app_process"));
+    }
+    match main(args.into_iter()) {
         Ok(_) => echo!("touchHLE finished"),
         Err(e) => echo!("touchHLE errored: {e:?}"),
     }

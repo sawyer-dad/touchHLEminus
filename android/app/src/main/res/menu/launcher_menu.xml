@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_refresh"
+        android:title="@string/menu_refresh" />
+    <item
+        android:id="@+id/action_set_wallpaper"
+        android:title="@string/menu_set_wallpaper" />
+    <item
+        android:id="@+id/action_clear_wallpaper"
+        android:title="@string/menu_clear_wallpaper" />
+    <item
+        android:id="@+id/action_copyright"
+        android:title="@string/copyright_info" />
+    <item
+        android:id="@+id/action_website"
+        android:title="@string/website_label" />
+    <item
+        android:id="@+id/action_about"
+        android:title="@string/about_title" />
+</menu>

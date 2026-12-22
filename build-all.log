@@ -1,0 +1,582 @@
+Submodule 'vendor/SDL' (https://github.com/libsdl-org/SDL.git) registered for path 'vendor/SDL'
+Submodule 'dynarmic' (https://github.com/touchHLE/dynarmic.git) registered for path 'vendor/dynarmic'
+Submodule 'openal-soft' (https://github.com/kcat/openal-soft) registered for path 'vendor/openal-soft'
+Submodule 'stb' (https://github.com/nothings/stb.git) registered for path 'vendor/stb'
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/SDL'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/dynarmic'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/openal-soft'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/stb'...
+Submodule path 'vendor/SDL': checked out '07d0f51fa292895443f563f0cbde4cb3802d87fa'
+Submodule path 'vendor/dynarmic': checked out 'e0f6bd9d0b48ed6e536672c0c9abbe87961be861'
+Submodule path 'vendor/openal-soft': checked out '23c8a35505fe6ab7a5c87754911a133b23ac75cf'
+From https://github.com/nothings/stb
+ * branch            9f1776a36d2a3d63c52f705c3a84b372cfed4340 -> FETCH_HEAD
+Submodule path 'vendor/stb': checked out '9f1776a36d2a3d63c52f705c3a84b372cfed4340'
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 101553425 bytes (97 MiB)
+
+Extracting archive: boost_1_81_0.7z
+--
+Path = boost_1_81_0.7z
+Type = 7z
+Physical Size = 101553425
+Headers Size = 805849
+Method = LZMA2:26
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Folders: 6951
+Files: 74085
+Size:       730345957
+Compressed: 101553425
+info: downloading component rust-std
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m cargo-ndk v3.5.4
+[1m[92m  Installing[0m cargo-ndk v3.5.4
+[1m[92m    Updating[0m crates.io index
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m anyhow v1.0.75
+[1m[92m  Downloaded[0m dunce v1.0.4
+[1m[92m  Downloaded[0m once_cell v1.19.0
+[1m[92m  Downloaded[0m thiserror-impl v1.0.50
+[1m[92m  Downloaded[0m camino v1.1.6
+[1m[92m  Downloaded[0m bitflags v2.4.1
+[1m[92m  Downloaded[0m cargo_metadata v0.18.1
+[1m[92m  Downloaded[0m eieio v1.0.0
+[1m[92m  Downloaded[0m pathos v0.3.0
+[1m[92m  Downloaded[0m cargo-platform v0.1.5
+[1m[92m  Downloaded[0m termcolor v1.4.0
+[1m[92m  Downloaded[0m unicode-ident v1.0.12
+[1m[92m  Downloaded[0m itoa v1.0.9
+[1m[92m  Downloaded[0m equivalent v1.0.1
+[1m[92m  Downloaded[0m iref v1.4.3
+[1m[92m  Downloaded[0m pct-str v1.2.0
+[1m[92m  Downloaded[0m serde_derive v1.0.197
+[1m[92m  Downloaded[0m os_str_bytes v2.4.0
+[1m[92m  Downloaded[0m utf8-decode v1.0.1
+[1m[92m  Downloaded[0m gumdrop_derive v0.8.1
+[1m[92m  Downloaded[0m percent-encoding v2.3.1
+[1m[92m  Downloaded[0m version_check v0.9.4
+[1m[92m  Downloaded[0m is-terminal v0.4.9
+[1m[92m  Downloaded[0m toml_datetime v0.6.5
+[1m[92m  Downloaded[0m errno v0.3.8
+[1m[92m  Downloaded[0m quote v1.0.36
+[1m[92m  Downloaded[0m serde_spanned v0.6.4
+[1m[92m  Downloaded[0m thiserror v1.0.50
+[1m[92m  Downloaded[0m log v0.4.20
+[1m[92m  Downloaded[0m semver v1.0.20
+[1m[92m  Downloaded[0m smallvec v1.11.2
+[1m[92m  Downloaded[0m toml v0.8.8
+[1m[92m  Downloaded[0m gumdrop v0.8.1
+[1m[92m  Downloaded[0m indexmap v2.1.0
+[1m[92m  Downloaded[0m proc-macro2 v1.0.79
+[1m[92m  Downloaded[0m ryu v1.0.15
+[1m[92m  Downloaded[0m serde v1.0.197
+[1m[92m  Downloaded[0m memchr v2.6.4
+[1m[92m  Downloaded[0m serde_json v1.0.115
+[1m[92m  Downloaded[0m toml_edit v0.21.0
+[1m[92m  Downloaded[0m winnow v0.5.26
+[1m[92m  Downloaded[0m hashbrown v0.14.3
+[1m[92m  Downloaded[0m syn v1.0.109
+[1m[92m  Downloaded[0m syn v2.0.58
+[1m[92m  Downloaded[0m rustix v0.38.27
+[1m[92m  Downloaded[0m libc v0.2.150
+[1m[92m  Downloaded[0m linux-raw-sys v0.4.12
+[1m[92m   Compiling[0m proc-macro2 v1.0.79
+[1m[92m   Compiling[0m unicode-ident v1.0.12
+[1m[92m   Compiling[0m serde v1.0.197
+[1m[92m   Compiling[0m syn v1.0.109
+[1m[92m   Compiling[0m thiserror v1.0.50
+[1m[92m   Compiling[0m rustix v0.38.27
+[1m[92m   Compiling[0m serde_json v1.0.115
+[1m[92m   Compiling[0m libc v0.2.150
+[1m[92m   Compiling[0m hashbrown v0.14.3
+[1m[92m   Compiling[0m equivalent v1.0.1
+[1m[92m   Compiling[0m camino v1.1.6
+[1m[92m   Compiling[0m utf8-decode v1.0.1
+[1m[92m   Compiling[0m semver v1.0.20
+[1m[92m   Compiling[0m pct-str v1.2.0
+[1m[92m   Compiling[0m quote v1.0.36
+[1m[92m   Compiling[0m syn v2.0.58
+[1m[92m   Compiling[0m winnow v0.5.26
+[1m[92m   Compiling[0m indexmap v2.1.0
+[1m[92m   Compiling[0m bitflags v2.4.1
+[1m[92m   Compiling[0m itoa v1.0.9
+[1m[92m   Compiling[0m anyhow v1.0.75
+[1m[92m   Compiling[0m ryu v1.0.15
+[1m[92m   Compiling[0m linux-raw-sys v0.4.12
+[1m[92m   Compiling[0m smallvec v1.11.2
+[1m[92m   Compiling[0m gumdrop_derive v0.8.1
+[1m[92m   Compiling[0m iref v1.4.3
+[1m[92m   Compiling[0m serde_derive v1.0.197
+[1m[92m   Compiling[0m thiserror-impl v1.0.50
+[1m[92m   Compiling[0m os_str_bytes v2.4.0
+[1m[92m   Compiling[0m log v0.4.20
+[1m[92m   Compiling[0m percent-encoding v2.3.1
+[1m[92m   Compiling[0m eieio v1.0.0
+[1m[92m   Compiling[0m once_cell v1.19.0
+[1m[92m   Compiling[0m pathos v0.3.0
+[1m[92m   Compiling[0m gumdrop v0.8.1
+[1m[92m   Compiling[0m is-terminal v0.4.9
+[1m[92m   Compiling[0m termcolor v1.4.0
+[1m[92m   Compiling[0m version_check v0.9.4
+[1m[92m   Compiling[0m dunce v1.0.4
+[1m[92m   Compiling[0m serde_spanned v0.6.4
+[1m[92m   Compiling[0m toml_datetime v0.6.5
+[1m[92m   Compiling[0m cargo-platform v0.1.5
+[1m[92m   Compiling[0m toml_edit v0.21.0
+[1m[92m   Compiling[0m cargo_metadata v0.18.1
+[1m[92m   Compiling[0m toml v0.8.8
+[1m[92m   Compiling[0m cargo-ndk v3.5.4
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 16.51s
+[1m[92m  Installing[0m /home/runner/.cargo/bin/cargo-ndk
+[1m[92m  Installing[0m /home/runner/.cargo/bin/cargo-ndk-env
+[1m[92m   Installed[0m package `cargo-ndk v3.5.4` (executables `cargo-ndk`, `cargo-ndk-env`)
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 136920070 bytes (131 MiB)
+
+Extracting archive: gradle-8.11.1-bin.zip
+--
+Path = gradle-8.11.1-bin.zip
+Type = zip
+Physical Size = 136920070
+
+Everything is Ok
+
+Folders: 6
+Files: 314
+Size:       151472599
+Compressed: 136920070
+total 88
+drwxrwxrwx 22 root root 4096 Dec 14 21:41 .
+drwxrwxrwx 11 root root 4096 Dec 14 21:42 ..
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34-ext10
+total 20
+drwxrwxrwx  5 root root 4096 Dec 14 21:42 .
+drwxrwxrwx 11 root root 4096 Dec 14 21:42 ..
+drwxrwxrwx 11 root root 4096 Dec 14 21:42 27.3.13750724
+drwxrwxrwx 11 root root 4096 Dec 14 21:41 29.0.14206865
+drwxrwxrwx 10 root root 4096 Dec 14 21:41 30.0.16248370
+Downloading android-ndk-r25c...
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 39 506.5M  39 201.6M   0      0 201.0M      0   00:02   00:01   00:01 201.2M 85 506.5M  85 433.3M   0      0 216.4M      0   00:02   00:02         216.5M100 506.5M 100 506.5M   0      0 217.6M      0   00:02   00:02         216.5M100 506.5M 100 506.5M   0      0 217.6M      0   00:02   00:02         216.5M100 506.5M 100 506.5M   0      0 217.6M      0   00:02   00:02         216.5M
+Extracted NDK to /home/runner/work/touchHLEminus/touchHLEminus/android-ndk
+Pkg.Desc = Android NDK
+Pkg.Revision = 25.2.9519653
+sdk.dir=/usr/local/lib/android/sdk
+ndk.dir=/home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c
+Platform 34 android.jar verified.
+=== Phase 1: Fast Kotlin/Java/AAPT2 compile check (native Rust skipped) ===
+
+Welcome to Gradle 8.11.1!
+
+Here are the highlights of this release:
+ - Parallel load and store for Configuration Cache
+ - Java compilation errors at the end of the build output
+ - Consolidated report for warnings and deprecations
+
+For more details see https://docs.gradle.org/8.11.1/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :app
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:generateReleaseBuildConfig
+> Task :app:generateReleaseResValues
+> Task :app:checkReleaseAarMetadata
+> Task :app:mapReleaseSourceSetPaths
+> Task :app:generateReleaseResources
+> Task :app:createReleaseCompatibleScreenManifests
+> Task :app:extractDeepLinksRelease
+> Task :app:mergeReleaseResources
+> Task :app:processReleaseMainManifest
+> Task :app:processReleaseManifest
+> Task :app:processReleaseManifestForPackage
+> Task :app:javaPreCompileRelease
+> Task :app:processReleaseResources
+> Task :app:compileReleaseKotlin
+
+> Task :app:compileReleaseJavaWithJavac
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+[Incubating] Problems report is available at: file:///home/runner/work/touchHLEminus/touchHLEminus/android/build/reports/problems/problems-report.html
+
+BUILD SUCCESSFUL in 1m 43s
+15 actionable tasks: 15 executed
+=== Phase 2: Full assembleRelease (Rust native + APK packaging) ===
+
+> Configure project :app
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+WARNING: [CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+[CXX5106] NDK was located by using ndk.dir property. This method is deprecated and will be removed in a future release. If you delete ndk.dir from local.properties and set android.ndkVersion to [25.2.9519653] then NDK at /usr/local/lib/android/sdk/ndk/25.2.9519653 will be used. https://developer.android.com/r/studio-ui/ndk-dir
+
+> Task :app:preBuild UP-TO-DATE
+> Task :app:preReleaseBuild UP-TO-DATE
+> Task :app:mergeReleaseNativeDebugMetadata NO-SOURCE
+> Task :app:checkKotlinGradlePluginConfigurationErrors SKIPPED
+> Task :app:generateReleaseBuildConfig UP-TO-DATE
+> Task :app:checkReleaseAarMetadata UP-TO-DATE
+> Task :app:generateReleaseResValues UP-TO-DATE
+> Task :app:mapReleaseSourceSetPaths UP-TO-DATE
+> Task :app:generateReleaseResources UP-TO-DATE
+> Task :app:mergeReleaseResources UP-TO-DATE
+> Task :app:createReleaseCompatibleScreenManifests UP-TO-DATE
+> Task :app:extractDeepLinksRelease UP-TO-DATE
+> Task :app:processReleaseMainManifest UP-TO-DATE
+> Task :app:processReleaseManifest UP-TO-DATE
+> Task :app:processReleaseManifestForPackage UP-TO-DATE
+> Task :app:processReleaseResources UP-TO-DATE
+> Task :app:compileReleaseKotlin UP-TO-DATE
+> Task :app:javaPreCompileRelease UP-TO-DATE
+> Task :app:compileReleaseJavaWithJavac UP-TO-DATE
+> Task :app:mergeReleaseShaders
+> Task :app:compileReleaseShaders NO-SOURCE
+> Task :app:configureNdkBuildDebug[arm64-v8a]
+> Task :app:buildNdkBuildDebug[arm64-v8a]
+> Task :app:externalNativeBuildRelease
+> Task :app:generateReleaseAssets UP-TO-DATE
+
+> Task :app:buildCargoNdkRelease
+    Building arm64-v8a (aarch64-linux-android)
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m os_str_bytes v6.4.1
+[1m[92m  Downloaded[0m cfg-if v1.0.0
+[1m[92m  Downloaded[0m ab_glyph_rasterizer v0.1.8
+[1m[92m  Downloaded[0m time-core v0.1.6
+[1m[92m  Downloaded[0m time v0.3.44
+[1m[92m  Downloaded[0m unicode-width v0.1.10
+[1m[92m  Downloaded[0m toml v0.5.11
+[1m[92m  Downloaded[0m version-compare v0.1.1
+[1m[92m  Downloaded[0m zip v0.6.4
+[1m[92m  Downloaded[0m typenum v1.19.0
+[1m[92m  Downloaded[0m windows-link v0.2.0
+[1m[92m  Downloaded[0m ttf-parser v0.15.2
+[1m[92m  Downloaded[0m memchr v2.5.0
+[1m[92m  Downloaded[0m time-macros v0.2.24
+[1m[92m  Downloaded[0m lazy_static v1.4.0
+[1m[92m  Downloaded[0m unicode-ident v1.0.5
+[1m[92m  Downloaded[0m symphonia-common v0.6.0
+[1m[92m  Downloaded[0m heck v0.4.1
+[1m[92m  Downloaded[0m camino v1.1.2
+[1m[92m  Downloaded[0m num-complex v0.4.6
+[1m[92m  Downloaded[0m proc-macro-error v1.0.4
+[1m[92m  Downloaded[0m log v0.4.17
+[1m[92m  Downloaded[0m clap v3.2.23
+[1m[92m  Downloaded[0m xml-rs v0.8.4
+[1m[92m  Downloaded[0m ansi_term v0.12.1
+[1m[92m  Downloaded[0m regex-automata v0.1.10
+[1m[92m  Downloaded[0m symphonia-format-isomp4 v0.6.0
+[1m[92m  Downloaded[0m bitflags v2.11.0
+[1m[92m  Downloaded[0m cpufeatures v0.2.17
+[1m[92m  Downloaded[0m hound v3.5.0
+[1m[92m  Downloaded[0m bitflags v1.3.2
+[1m[92m  Downloaded[0m nibarchive v0.1.0
+[1m[92m  Downloaded[0m regex-lite v0.1.9
+[1m[92m  Downloaded[0m symphonia v0.6.0
+[1m[92m  Downloaded[0m serde_derive v1.0.228
+[1m[92m  Downloaded[0m uuid v1.2.2
+[1m[92m  Downloaded[0m sha1 v0.10.6
+[1m[92m  Downloaded[0m adler v1.0.2
+[1m[92m  Downloaded[0m strsim v0.10.0
+[1m[92m  Downloaded[0m cargo-license v0.5.1
+[1m[92m  Downloaded[0m termcolor v1.2.0
+[1m[92m  Downloaded[0m anyhow v1.0.68
+[1m[92m  Downloaded[0m miniz_oxide v0.6.2
+[1m[92m  Downloaded[0m flate2 v1.0.25
+[1m[92m  Downloaded[0m extended v0.1.0
+[1m[92m  Downloaded[0m indexmap v2.12.1
+[1m[92m  Downloaded[0m csv v1.1.6
+[1m[92m  Downloaded[0m block-buffer v0.10.4
+[1m[92m  Downloaded[0m digest v0.10.7
+[1m[92m  Downloaded[0m corosensei v0.3.2
+[1m[92m  Downloaded[0m crypto-common v0.1.7
+[1m[92m  Downloaded[0m csv-core v0.1.10
+[1m[92m  Downloaded[0m symphonia-bundle-mp3 v0.6.0
+[1m[92m  Downloaded[0m md-5 v0.10.6
+[1m[92m  Downloaded[0m scopeguard v1.2.0
+[1m[92m  Downloaded[0m autocfg v1.1.0
+[1m[92m  Downloaded[0m deranged v0.5.5
+[1m[92m  Downloaded[0m indexmap v1.9.2
+[1m[92m  Downloaded[0m itoa v1.0.4
+[1m[92m  Downloaded[0m num-conv v0.1.0
+[1m[92m  Downloaded[0m once_cell v1.17.0
+[1m[92m  Downloaded[0m hashbrown v0.12.3
+[1m[92m  Downloaded[0m symphonia-core v0.6.0
+[1m[92m  Downloaded[0m cmake v0.1.49
+[1m[92m  Downloaded[0m thiserror-impl v1.0.37
+[1m[92m  Downloaded[0m symphonia-codec-adpcm v0.6.0
+[1m[92m  Downloaded[0m symphonia-codec-alac v0.6.0
+[1m[92m  Downloaded[0m windows-sys v0.61.0
+[1m[92m  Downloaded[0m proc-macro-error-attr v1.0.4
+[1m[92m  Downloaded[0m rusttype v0.9.3
+[1m[92m  Downloaded[0m quote v1.0.42
+[1m[92m  Downloaded[0m bytemuck v1.14.3
+[1m[92m  Downloaded[0m proc-macro2 v1.0.103
+[1m[92m  Downloaded[0m atty v0.2.14
+[1m[92m  Downloaded[0m cargo-platform v0.1.2
+[1m[92m  Downloaded[0m equivalent v1.0.2
+[1m[92m  Downloaded[0m mach_object v0.1.17
+[1m[92m  Downloaded[0m serde_core v1.0.228
+[1m[92m  Downloaded[0m clap_derive v3.2.18
+[1m[92m  Downloaded[0m generic-array v0.14.7
+[1m[92m  Downloaded[0m crc32fast v1.3.2
+[1m[92m  Downloaded[0m getopts v0.2.21
+[1m[92m  Downloaded[0m symphonia-codec-aac v0.6.0
+[1m[92m  Downloaded[0m powerfmt v0.2.0
+[1m[92m  Downloaded[0m gl_generator v0.14.0
+[1m[92m  Downloaded[0m cargo_metadata v0.15.3
+[1m[92m  Downloaded[0m serde_json v1.0.91
+[1m[92m  Downloaded[0m symphonia-metadata v0.6.0
+[1m[92m  Downloaded[0m base64 v0.22.1
+[1m[92m  Downloaded[0m owned_ttf_parser v0.15.2
+[1m[92m  Downloaded[0m textwrap v0.16.0
+[1m[92m  Downloaded[0m quick-xml v0.38.4
+[1m[92m  Downloaded[0m syn v1.0.105
+[1m[92m  Downloaded[0m syn v2.0.111
+[1m[92m  Downloaded[0m getrandom v0.2.17
+[1m[92m  Downloaded[0m libc v0.2.180
+[1m[92m  Downloaded[0m bstr v0.2.17
+[1m[92m  Downloaded[0m ryu v1.0.12
+[1m[92m  Downloaded[0m symphonia-format-riff v0.6.0
+[1m[92m  Downloaded[0m khronos_api v3.1.0
+[1m[92m  Downloaded[0m clap_lex v0.2.4
+[1m[92m  Downloaded[0m cc v1.0.83
+[1m[92m  Downloaded[0m serde v1.0.228
+[1m[92m  Downloaded[0m hashbrown v0.16.1
+[1m[92m  Downloaded[0m byteorder v1.4.3
+[1m[92m  Downloaded[0m encoding_rs v0.8.35
+[1m[92m  Downloaded[0m semver v1.0.16
+[1m[92m  Downloaded[0m itoa v0.4.8
+[1m[92m  Downloaded[0m num-traits v0.2.19
+[1m[92m  Downloaded[0m thiserror v1.0.37
+[1m[92m  Downloaded[0m smallvec v1.15.1
+[1m[92m  Downloaded[0m symphonia-format-caf v0.6.0
+[1m[92m  Downloaded[0m plist v1.8.0
+[1m[92m  Downloaded[0m symphonia-codec-pcm v0.6.0
+[1m[92m   Compiling[0m autocfg v1.1.0
+[1m[92m   Compiling[0m libc v0.2.180
+[1m[92m   Compiling[0m proc-macro2 v1.0.103
+[1m[92m   Compiling[0m quote v1.0.42
+[1m[92m   Compiling[0m unicode-ident v1.0.5
+[1m[92m   Compiling[0m cfg-if v1.0.0
+[1m[92m   Compiling[0m log v0.4.17
+[1m[92m   Compiling[0m version_check v0.9.4
+[1m[92m   Compiling[0m serde_core v1.0.228
+[1m[92m   Compiling[0m num-traits v0.2.19
+[1m[92m   Compiling[0m lazy_static v1.4.0
+[1m[92m   Compiling[0m syn v2.0.111
+[1m[92m   Compiling[0m cc v1.0.83
+[1m[92m   Compiling[0m syn v1.0.105
+[1m[92m   Compiling[0m serde v1.0.228
+[1m[92m   Compiling[0m cmake v0.1.49
+[1m[92m   Compiling[0m num-complex v0.4.6
+[1m[92m   Compiling[0m bitflags v2.11.0
+[1m[92m   Compiling[0m bytemuck v1.14.3
+[1m[92m   Compiling[0m smallvec v1.15.1
+[1m[92m   Compiling[0m symphonia-core v0.6.0
+[1m[92m   Compiling[0m serde_derive v1.0.228
+[1m[92m   Compiling[0m thiserror v1.0.37
+[1m[92m   Compiling[0m proc-macro-error-attr v1.0.4
+[1m[92m   Compiling[0m khronos_api v3.1.0
+[1m[92m   Compiling[0m memchr v2.5.0
+[1m[92m   Compiling[0m regex-lite v0.1.9
+[1m[92m   Compiling[0m typenum v1.19.0
+[1m[92m   Compiling[0m thiserror-impl v1.0.37
+[1m[92m   Compiling[0m symphonia-metadata v0.6.0
+[1m[92m   Compiling[0m generic-array v0.14.7
+[1m[92m   Compiling[0m proc-macro-error v1.0.4
+[1m[92m   Compiling[0m indexmap v1.9.2
+[1m[92m   Compiling[0m serde_json v1.0.91
+[1m[92m   Compiling[0m ryu v1.0.12
+[1m[92m   Compiling[0m version-compare v0.1.1
+[1m[92m   Compiling[0m camino v1.1.2
+[1m[92m   Compiling[0m xml-rs v0.8.4
+[1m[92m   Compiling[0m semver v1.0.16
+[1m[92m   Compiling[0m sdl2-sys v0.37.0 (https://github.com/touchHLE/rust-sdl2?tag=touchHLE-3#b67f98fe)
+[1m[92m   Compiling[0m gl_generator v0.14.0
+[1m[92m   Compiling[0m symphonia-common v0.6.0
+[1m[92m   Compiling[0m itoa v1.0.4
+[1m[92m   Compiling[0m regex-automata v0.1.10
+[1m[92m   Compiling[0m os_str_bytes v6.4.1
+[1m[92m   Compiling[0m heck v0.4.1
+[1m[92m   Compiling[0m hashbrown v0.12.3
+[1m[92m   Compiling[0m anyhow v1.0.68
+[1m[92m   Compiling[0m clap_derive v3.2.18
+[1m[92m   Compiling[0m bstr v0.2.17
+[1m[92m   Compiling[0m clap_lex v0.2.4
+[1m[92m   Compiling[0m csv-core v0.1.10
+[1m[92m   Compiling[0m cargo-platform v0.1.2
+[1m[92m   Compiling[0m atty v0.2.14
+[1m[92m   Compiling[0m num-conv v0.1.0
+[1m[92m   Compiling[0m strsim v0.10.0
+[1m[92m   Compiling[0m itoa v0.4.8
+[1m[92m   Compiling[0m time-core v0.1.6
+[1m[92m   Compiling[0m termcolor v1.2.0
+[1m[92m   Compiling[0m unicode-width v0.1.10
+[1m[92m   Compiling[0m textwrap v0.16.0
+[1m[92m   Compiling[0m powerfmt v0.2.0
+[1m[92m   Compiling[0m bitflags v1.3.2
+[1m[92m   Compiling[0m once_cell v1.17.0
+[1m[92m   Compiling[0m crc32fast v1.3.2
+[1m[92m   Compiling[0m clap v3.2.23
+[1m[92m   Compiling[0m deranged v0.5.5
+[1m[92m   Compiling[0m getopts v0.2.21
+[1m[92m   Compiling[0m time-macros v0.2.24
+[1m[92m   Compiling[0m csv v1.1.6
+[1m[92m   Compiling[0m cargo_metadata v0.15.3
+[1m[92m   Compiling[0m block-buffer v0.10.4
+[1m[92m   Compiling[0m crypto-common v0.1.7
+[1m[92m   Compiling[0m toml v0.5.11
+[1m[92m   Compiling[0m adler v1.0.2
+[1m[92m   Compiling[0m ansi_term v0.12.1
+[1m[92m   Compiling[0m time v0.3.44
+[1m[92m   Compiling[0m cargo-license v0.5.1
+[1m[92m   Compiling[0m miniz_oxide v0.6.2
+[1m[92m   Compiling[0m digest v0.10.7
+[1m[92m   Compiling[0m touchHLE_gl_bindings v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/gles/gl_bindings)
+[1m[92m   Compiling[0m getrandom v0.2.17
+[1m[92m   Compiling[0m touchHLE_stb_image_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/image/stb_image_wrapper)
+[1m[92m   Compiling[0m touchHLE_openal_soft_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/audio/openal_soft_wrapper)
+[1m[92m   Compiling[0m touchHLE_dynarmic_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/cpu/dynarmic_wrapper)
+[1m[92m   Compiling[0m touchHLE_pvrt_decompress_wrapper v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/image/pvrt_decompress_wrapper)
+[1m[92m   Compiling[0m corosensei v0.3.2
+[1m[92m   Compiling[0m hashbrown v0.16.1
+[1m[92m   Compiling[0m ttf-parser v0.15.2
+[1m[92m   Compiling[0m extended v0.1.0
+[1m[92m   Compiling[0m sdl2 v0.37.0 (https://github.com/touchHLE/rust-sdl2?tag=touchHLE-3#b67f98fe)
+[1m[92m   Compiling[0m touchHLE_version v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus/src/version)
+[1m[92m   Compiling[0m equivalent v1.0.2
+[1m[92m   Compiling[0m byteorder v1.4.3
+[1m[92m   Compiling[0m indexmap v2.12.1
+[1m[33mwarning[0m: touchHLE_version@0.3.0: Cargo.toml version (v0.3.0) is not a prefix of `git describe` version (5cff3c91)!
+[1m[92m   Compiling[0m symphonia-format-riff v0.6.0
+[1m[92m   Compiling[0m owned_ttf_parser v0.15.2
+[1m[92m   Compiling[0m uuid v1.2.2
+[1m[92m   Compiling[0m flate2 v1.0.25
+[1m[92m   Compiling[0m quick-xml v0.38.4
+[1m[92m   Compiling[0m touchHLE v0.3.0 (/home/runner/work/touchHLEminus/touchHLEminus)
+[1m[92m   Compiling[0m symphonia-codec-alac v0.6.0
+[1m[92m   Compiling[0m symphonia-format-caf v0.6.0
+[1m[92m   Compiling[0m symphonia-format-isomp4 v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-aac v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-adpcm v0.6.0
+[1m[92m   Compiling[0m symphonia-bundle-mp3 v0.6.0
+[1m[92m   Compiling[0m symphonia-codec-pcm v0.6.0
+[1m[92m   Compiling[0m cpufeatures v0.2.17
+[1m[92m   Compiling[0m ab_glyph_rasterizer v0.1.8
+[1m[92m   Compiling[0m windows-link v0.2.0
+[1m[92m   Compiling[0m base64 v0.22.1
+[1m[92m   Compiling[0m scopeguard v1.2.0
+[1m[92m   Compiling[0m plist v1.8.0
+[1m[92m   Compiling[0m windows-sys v0.61.0
+[1m[92m   Compiling[0m rusttype v0.9.3
+[1m[92m   Compiling[0m sha1 v0.10.6
+[1m[92m   Compiling[0m symphonia v0.6.0
+[1m[92m   Compiling[0m zip v0.6.4
+[1m[92m   Compiling[0m mach_object v0.1.17
+[1m[92m   Compiling[0m md-5 v0.10.6
+[1m[92m   Compiling[0m encoding_rs v0.8.35
+[1m[92m   Compiling[0m hound v3.5.0
+[1m[92m   Compiling[0m nibarchive v0.1.0
+[1m[33mwarning[0m[1m: irrefutable `if let` pattern[0m
+   [1m[94m--> [0msrc/environment.rs:649:16
+    [1m[94m|[0m
+[1m[94m649[0m [1m[94m|[0m             if let Err(e) = res {
+    [1m[94m|[0m                [1m[33m^^^^^^^^^^^^^^^^[0m
+    [1m[94m|[0m
+    [1m[94m= [0m[1mnote[0m: this pattern will always match, so the `if let` is useless
+    [1m[94m= [0m[1mhelp[0m: consider replacing the `if let` with a `let`
+    [1m[94m= [0m[1mnote[0m: `#[warn(irrefutable_let_patterns)]` on by default
+
+[1m[33mwarning[0m: `touchHLE` (lib) generated 1 warning
+[1m[33mwarning[0m[1m: unused dependency `cmake`[0m
+  [1m[94m--> [0mCargo.toml:88:1
+   [1m[94m|[0m
+[1m[94m88[0m [1m[94m|[0m cmake = { workspace = true }
+   [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+   [1m[94m= [0m[1mnote[0m: `cargo::unused_dependencies` is set to `warn` by default
+[1m[96mhelp[0m: consider removing the dependency on `cmake`
+[1m[33mwarning[0m[1m: unused dependency `gl_generator`[0m
+  [1m[94m--> [0mCargo.toml:89:1
+   [1m[94m|[0m
+[1m[94m89[0m [1m[94m|[0m gl_generator = { workspace = true }
+   [1m[94m|[0m [1m[33m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+   [1m[94m|[0m
+[1m[96mhelp[0m: consider removing the dependency on `gl_generator`
+[1m[33mwarning[0m: `touchHLE` (manifest) generated 2 warnings
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 2m 34s
+
+> Task :app:prepareLicenseAssets
+Using Cargo license OUT_DIR: /home/runner/work/touchHLEminus/touchHLEminus/target/aarch64-linux-android/release/build/touchHLE/4e08eea058951b0a/out
+
+> Task :app:mergeReleaseAssets
+> Task :app:compressReleaseAssets
+> Task :app:checkReleaseDuplicateClasses
+> Task :app:desugarReleaseFileDependencies

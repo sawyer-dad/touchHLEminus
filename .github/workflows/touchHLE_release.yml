@@ -256,12 +256,10 @@ jobs:
             echo "=== Phase 1: Fast Kotlin/Java/AAPT2 compile check (native Rust skipped) ==="
             ../gradle/gradle-8.11.1/bin/gradle :app:compileReleaseKotlin :app:compileReleaseJavaWithJavac \
               -x buildCargoNdkRelease -x externalNativeBuildRelease \
-              -x lintVitalRelease -x lint -x lintRelease \
               --stacktrace --console=plain
 
             echo "=== Phase 2: Full assembleRelease (Rust native + APK packaging) ==="
             ../gradle/gradle-8.11.1/bin/gradle assembleRelease \
-              -x lintVitalRelease -x lint -x lintRelease \
               --stacktrace --console=plain
 
             cd "$GITHUB_WORKSPACE"

@@ -1,0 +1,437 @@
+Submodule 'vendor/SDL' (https://github.com/libsdl-org/SDL.git) registered for path 'vendor/SDL'
+Submodule 'dynarmic' (https://github.com/touchHLE/dynarmic.git) registered for path 'vendor/dynarmic'
+Submodule 'openal-soft' (https://github.com/kcat/openal-soft) registered for path 'vendor/openal-soft'
+Submodule 'stb' (https://github.com/nothings/stb.git) registered for path 'vendor/stb'
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/SDL'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/dynarmic'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/openal-soft'...
+Cloning into '/home/runner/work/touchHLEminus/touchHLEminus/vendor/stb'...
+Submodule path 'vendor/SDL': checked out '07d0f51fa292895443f563f0cbde4cb3802d87fa'
+Submodule path 'vendor/dynarmic': checked out 'e0f6bd9d0b48ed6e536672c0c9abbe87961be861'
+Submodule path 'vendor/openal-soft': checked out '23c8a35505fe6ab7a5c87754911a133b23ac75cf'
+From https://github.com/nothings/stb
+ * branch            9f1776a36d2a3d63c52f705c3a84b372cfed4340 -> FETCH_HEAD
+Submodule path 'vendor/stb': checked out '9f1776a36d2a3d63c52f705c3a84b372cfed4340'
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 101553425 bytes (97 MiB)
+
+Extracting archive: boost_1_81_0.7z
+--
+Path = boost_1_81_0.7z
+Type = 7z
+Physical Size = 101553425
+Headers Size = 805849
+Method = LZMA2:26
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Folders: 6951
+Files: 74085
+Size:       730345957
+Compressed: 101553425
+info: downloading component rust-std
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m cargo-ndk v3.5.4
+[1m[92m  Installing[0m cargo-ndk v3.5.4
+[1m[92m    Updating[0m crates.io index
+[1m[92m    Updating[0m crates.io index
+[1m[92m Downloading[0m crates ...
+[1m[92m  Downloaded[0m dunce v1.0.4
+[1m[92m  Downloaded[0m anyhow v1.0.75
+[1m[92m  Downloaded[0m cargo-platform v0.1.5
+[1m[92m  Downloaded[0m toml v0.8.8
+[1m[92m  Downloaded[0m bitflags v2.4.1
+[1m[92m  Downloaded[0m cargo_metadata v0.18.1
+[1m[92m  Downloaded[0m camino v1.1.6
+[1m[92m  Downloaded[0m thiserror v1.0.50
+[1m[92m  Downloaded[0m version_check v0.9.4
+[1m[92m  Downloaded[0m thiserror-impl v1.0.50
+[1m[92m  Downloaded[0m percent-encoding v2.3.1
+[1m[92m  Downloaded[0m utf8-decode v1.0.1
+[1m[92m  Downloaded[0m toml_datetime v0.6.5
+[1m[92m  Downloaded[0m unicode-ident v1.0.12
+[1m[92m  Downloaded[0m serde_json v1.0.115
+[1m[92m  Downloaded[0m toml_edit v0.21.0
+[1m[92m  Downloaded[0m syn v2.0.58
+[1m[92m  Downloaded[0m eieio v1.0.0
+[1m[92m  Downloaded[0m termcolor v1.4.0
+[1m[92m  Downloaded[0m is-terminal v0.4.9
+[1m[92m  Downloaded[0m ryu v1.0.15
+[1m[92m  Downloaded[0m winnow v0.5.26
+[1m[92m  Downloaded[0m iref v1.4.3
+[1m[92m  Downloaded[0m log v0.4.20
+[1m[92m  Downloaded[0m memchr v2.6.4
+[1m[92m  Downloaded[0m equivalent v1.0.1
+[1m[92m  Downloaded[0m proc-macro2 v1.0.79
+[1m[92m  Downloaded[0m quote v1.0.36
+[1m[92m  Downloaded[0m os_str_bytes v2.4.0
+[1m[92m  Downloaded[0m hashbrown v0.14.3
+[1m[92m  Downloaded[0m serde_derive v1.0.197
+[1m[92m  Downloaded[0m itoa v1.0.9
+[1m[92m  Downloaded[0m gumdrop_derive v0.8.1
+[1m[92m  Downloaded[0m pathos v0.3.0
+[1m[92m  Downloaded[0m pct-str v1.2.0
+[1m[92m  Downloaded[0m gumdrop v0.8.1
+[1m[92m  Downloaded[0m once_cell v1.19.0
+[1m[92m  Downloaded[0m smallvec v1.11.2
+[1m[92m  Downloaded[0m semver v1.0.20
+[1m[92m  Downloaded[0m serde v1.0.197
+[1m[92m  Downloaded[0m indexmap v2.1.0
+[1m[92m  Downloaded[0m serde_spanned v0.6.4
+[1m[92m  Downloaded[0m errno v0.3.8
+[1m[92m  Downloaded[0m syn v1.0.109
+[1m[92m  Downloaded[0m rustix v0.38.27
+[1m[92m  Downloaded[0m libc v0.2.150
+[1m[92m  Downloaded[0m linux-raw-sys v0.4.12
+[1m[92m   Compiling[0m proc-macro2 v1.0.79
+[1m[92m   Compiling[0m unicode-ident v1.0.12
+[1m[92m   Compiling[0m serde v1.0.197
+[1m[92m   Compiling[0m syn v1.0.109
+[1m[92m   Compiling[0m thiserror v1.0.50
+[1m[92m   Compiling[0m rustix v0.38.27
+[1m[92m   Compiling[0m libc v0.2.150
+[1m[92m   Compiling[0m equivalent v1.0.1
+[1m[92m   Compiling[0m hashbrown v0.14.3
+[1m[92m   Compiling[0m camino v1.1.6
+[1m[92m   Compiling[0m utf8-decode v1.0.1
+[1m[92m   Compiling[0m semver v1.0.20
+[1m[92m   Compiling[0m serde_json v1.0.115
+[1m[92m   Compiling[0m pct-str v1.2.0
+[1m[92m   Compiling[0m linux-raw-sys v0.4.12
+[1m[92m   Compiling[0m quote v1.0.36
+[1m[92m   Compiling[0m itoa v1.0.9
+[1m[92m   Compiling[0m anyhow v1.0.75
+[1m[92m   Compiling[0m syn v2.0.58
+[1m[92m   Compiling[0m indexmap v2.1.0
+[1m[92m   Compiling[0m bitflags v2.4.1
+[1m[92m   Compiling[0m smallvec v1.11.2
+[1m[92m   Compiling[0m winnow v0.5.26
+[1m[92m   Compiling[0m ryu v1.0.15
+[1m[92m   Compiling[0m iref v1.4.3
+[1m[92m   Compiling[0m gumdrop_derive v0.8.1
+[1m[92m   Compiling[0m serde_derive v1.0.197
+[1m[92m   Compiling[0m thiserror-impl v1.0.50
+[1m[92m   Compiling[0m os_str_bytes v2.4.0
+[1m[92m   Compiling[0m percent-encoding v2.3.1
+[1m[92m   Compiling[0m log v0.4.20
+[1m[92m   Compiling[0m once_cell v1.19.0
+[1m[92m   Compiling[0m eieio v1.0.0
+[1m[92m   Compiling[0m pathos v0.3.0
+[1m[92m   Compiling[0m gumdrop v0.8.1
+[1m[92m   Compiling[0m is-terminal v0.4.9
+[1m[92m   Compiling[0m dunce v1.0.4
+[1m[92m   Compiling[0m version_check v0.9.4
+[1m[92m   Compiling[0m termcolor v1.4.0
+[1m[92m   Compiling[0m toml_datetime v0.6.5
+[1m[92m   Compiling[0m serde_spanned v0.6.4
+[1m[92m   Compiling[0m cargo-platform v0.1.5
+[1m[92m   Compiling[0m toml_edit v0.21.0
+[1m[92m   Compiling[0m cargo_metadata v0.18.1
+[1m[92m   Compiling[0m toml v0.8.8
+[1m[92m   Compiling[0m cargo-ndk v3.5.4
+[1m[92m    Finished[0m `release` profile [optimized] target(s) in 16.70s
+[1m[92m  Installing[0m /home/runner/.cargo/bin/cargo-ndk
+[1m[92m  Installing[0m /home/runner/.cargo/bin/cargo-ndk-env
+[1m[92m   Installed[0m package `cargo-ndk v3.5.4` (executables `cargo-ndk`, `cargo-ndk-env`)
+openjdk version "17.0.21.1" 2026-11-17
+OpenJDK Runtime Environment Temurin-17.0.21.1+2 (build 17.0.21.1+2)
+OpenJDK 64-Bit Server VM Temurin-17.0.21.1+2 (build 17.0.21.1+2, mixed mode, sharing)
+rustc 1.100.1 (20ddd0171 2026-11-25)
+
+7-Zip 26.00 (x64) : Copyright (c) 1999-2026 Igor Pavlov : 2026-02-12
+ 64-bit locale=C.UTF-8 Threads:4 OPEN_MAX:65536, ASM
+
+Scanning the drive for archives:
+1 file, 136920070 bytes (131 MiB)
+
+Extracting archive: gradle-8.11.1-bin.zip
+--
+Path = gradle-8.11.1-bin.zip
+Type = zip
+Physical Size = 136920070
+
+Everything is Ok
+
+Folders: 6
+Files: 314
+Size:       151472599
+Compressed: 136920070
+SDK_ROOT=/usr/local/lib/android/sdk
+total 88
+drwxrwxrwx 22 root root 4096 Dec 14 21:41 .
+drwxrwxrwx 11 root root 4096 Dec 14 21:42 ..
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34-ext10
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34-ext11
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34-ext12
+drwxrwxrwx  6 root root 4096 Dec 14 21:41 android-34-ext8
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-35
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-35-ext14
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-35-ext15
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-36
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-36-ext18
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-36-ext19
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-36.1
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.0
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.1
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.2
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.2-beta1
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.2-beta2
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.2-beta3
+drwxrwxrwx  6 root root 4096 Dec 14 21:40 android-37.2-ext25
+drwxrwxrwx  6 root root 4096 Dec 14 21:39 android-38.0-beta1
+total 20
+drwxrwxrwx  5 root root 4096 Dec 14 21:42 .
+drwxrwxrwx 11 root root 4096 Dec 14 21:42 ..
+drwxrwxrwx 11 root root 4096 Dec 14 21:42 27.3.13750724
+drwxrwxrwx 11 root root 4096 Dec 14 21:41 29.0.14206865
+drwxrwxrwx 10 root root 4096 Dec 14 21:41 30.0.16248370
+Downloading android-ndk-r25c...
+  % Total    % Received % Xferd  Average Speed  Time    Time    Time   Current
+                                 Dload  Upload  Total   Spent   Left   Speed
+  0      0   0      0   0      0      0      0                              0 78 506.5M  78 400.0M   0      0 400.2M      0   00:01           00:01 400.0M100 506.5M 100 506.5M   0      0 418.1M      0   00:01   00:01         400.0M100 506.5M 100 506.5M   0      0 418.1M      0   00:01   00:01         400.0M100 506.5M 100 506.5M   0      0 418.1M      0   00:01   00:01         400.0M
+-rw-r--r-- 1 runner runner 507M Dec 22 14:00 /home/runner/work/touchHLEminus/touchHLEminus/android-ndk-r25c-linux.zip
+Extracted NDK with symlinks preserved.
+Using NDK_DIR=/usr/local/lib/android/sdk/ndk/25.2.9519653
+lrwxrwxrwx 1 runner runner 74 Dec 22 14:00 /usr/local/lib/android/sdk/ndk/25.2.9519653 -> /home/runner/work/touchHLEminus/touchHLEminus/android-ndk/android-ndk-r25c
+sdk.dir=/usr/local/lib/android/sdk
+ndk.dir=/usr/local/lib/android/sdk/ndk/25.2.9519653
+total 34676
+drwxrwxrwx  6 root root     4096 Dec 14 21:41 .
+drwxrwxrwx 22 root root     4096 Dec 14 21:41 ..
+-rwxrwxrwx  1 root root  7598952 Dec 14 21:41 android-stubs-src.jar
+-rwxrwxrwx  1 root root 26361808 Dec 14 21:41 android.jar
+-rwxrwxrwx  1 root root     4960 Dec 14 21:41 build.prop
+-rwxrwxrwx  1 root root  1404695 Dec 14 21:41 core-for-system-modules.jar
+drwxrwxrwx  3 root root     4096 Dec 14 21:41 data
+-rwxrwxrwx  1 root root    62871 Dec 14 21:41 framework.aidl
+drwxrwxrwx  3 root root     4096 Dec 14 21:41 optional
+-rwxrwxrwx  1 root root    18679 Dec 14 21:41 package.xml
+-rwxrwxrwx  1 root root      209 Dec 14 21:41 sdk.properties
+drwxrwxrwx 12 root root     4096 Dec 14 21:41 skins
+-rwxrwxrwx  1 root root      256 Dec 14 21:41 source.properties
+drwxrwxrwx  2 root root     4096 Dec 14 21:41 templates
+-rwxrwxrwx  1 root root    10558 Dec 14 21:41 uiautomator.jar
+=== Phase 1: Fast Kotlin/Java/AAPT2 compile check (native Rust skipped) ===
+
+Welcome to Gradle 8.11.1!
+
+Here are the highlights of this release:
+ - Parallel load and store for Configuration Cache
+ - Java compilation errors at the end of the build output
+ - Consolidated report for warnings and deprecations
+
+For more details see https://docs.gradle.org/8.11.1/release-notes.html
+
+Starting a Gradle Daemon (subsequent builds will be faster)
+
+> Configure project :app
+[CXX1102] Location specified by ndk.dir (/usr/local/lib/android/sdk/ndk/25.2.9519653) did not contain a valid NDK and couldn't be used
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '/home/runner/work/touchHLEminus/touchHLEminus/android/app/build.gradle.kts' line: 142
+
+* What went wrong:
+NDK is not installed
+
+* Try:
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+* Exception is:
+org.gradle.api.InvalidUserDataException: NDK is not installed
+	at com.android.build.gradle.internal.ndk.NdkInstallStatus.getOrThrow(NdkHandler.kt:61)
+	at com.android.build.gradle.BaseExtension$ndkDirectory$1.invoke(BaseExtension.kt:370)
+	at com.android.build.gradle.BaseExtension$ndkDirectory$1.invoke(BaseExtension.kt:366)
+	at com.android.build.gradle.BaseExtension$sam$org_gradle_api_Transformer$0.transform(BaseExtension.kt)
+	at org.gradle.api.internal.provider.ValueSupplier$Present.transform(ValueSupplier.java:519)
+	at org.gradle.api.internal.provider.TransformBackedProvider.mapValue(TransformBackedProvider.java:91)
+	at org.gradle.api.internal.provider.TransformBackedProvider.calculateOwnValue(TransformBackedProvider.java:82)
+	at org.gradle.api.internal.provider.AbstractMinimalProvider.calculateOwnPresentValue(AbstractMinimalProvider.java:80)
+	at org.gradle.api.internal.provider.AbstractMinimalProvider.get(AbstractMinimalProvider.java:100)
+	at com.android.build.gradle.BaseExtension.getNdkDirectory(BaseExtension.kt:371)
+	at Build_gradle$2.execute(build.gradle.kts:142)
+	at Build_gradle$2.execute(build.gradle.kts:136)
+	at org.gradle.internal.extensibility.ExtensionsStorage$ExtensionHolder.configure(ExtensionsStorage.java:177)
+	at org.gradle.internal.extensibility.ExtensionsStorage.configureExtension(ExtensionsStorage.java:64)
+	at org.gradle.internal.extensibility.DefaultConvention.configure(DefaultConvention.java:207)
+	at org.gradle.kotlin.dsl.Accessors4fznbe2pkasev0v7khyp4hqtcKt.cargoNdk(Unknown Source)
+	at Build_gradle.<init>(build.gradle.kts:136)
+	at Program.execute(Unknown Source)
+	at org.gradle.kotlin.dsl.execution.Interpreter$ProgramHost.eval(Interpreter.kt:516)
+	at org.gradle.kotlin.dsl.execution.Interpreter$ProgramHost.evaluateSecondStageOf(Interpreter.kt:445)
+	at Program.execute(Unknown Source)
+	at org.gradle.kotlin.dsl.execution.Interpreter$ProgramHost.eval(Interpreter.kt:516)
+	at org.gradle.kotlin.dsl.execution.Interpreter.eval(Interpreter.kt:214)
+	at org.gradle.kotlin.dsl.provider.StandardKotlinScriptEvaluator.evaluate(KotlinScriptEvaluator.kt:130)
+	at org.gradle.kotlin.dsl.provider.KotlinScriptPluginFactory$create$1.invoke(KotlinScriptPluginFactory.kt:46)
+	at org.gradle.kotlin.dsl.provider.KotlinScriptPluginFactory$create$1.invoke(KotlinScriptPluginFactory.kt:43)
+	at org.gradle.kotlin.dsl.provider.KotlinScriptPlugin.apply(KotlinScriptPlugin.kt:35)
+	at org.gradle.configuration.BuildOperationScriptPlugin$1.run(BuildOperationScriptPlugin.java:68)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.configuration.BuildOperationScriptPlugin.lambda$apply$0(BuildOperationScriptPlugin.java:65)
+	at org.gradle.internal.code.DefaultUserCodeApplicationContext.apply(DefaultUserCodeApplicationContext.java:44)
+	at org.gradle.configuration.BuildOperationScriptPlugin.apply(BuildOperationScriptPlugin.java:65)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.lambda$applyToMutableState$1(DefaultProjectStateRegistry.java:411)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.fromMutableState(DefaultProjectStateRegistry.java:429)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.applyToMutableState(DefaultProjectStateRegistry.java:410)
+	at org.gradle.configuration.project.BuildScriptProcessor.execute(BuildScriptProcessor.java:46)
+	at org.gradle.configuration.project.BuildScriptProcessor.execute(BuildScriptProcessor.java:27)
+	at org.gradle.configuration.project.ConfigureActionsProjectEvaluator.evaluate(ConfigureActionsProjectEvaluator.java:35)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$EvaluateProject.lambda$run$0(LifecycleProjectEvaluator.java:109)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.lambda$applyToMutableState$1(DefaultProjectStateRegistry.java:411)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.lambda$fromMutableState$2(DefaultProjectStateRegistry.java:434)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withReplacedLocks(DefaultWorkerLeaseService.java:359)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.fromMutableState(DefaultProjectStateRegistry.java:434)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.applyToMutableState(DefaultProjectStateRegistry.java:410)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator$EvaluateProject.run(LifecycleProjectEvaluator.java:100)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.configuration.project.LifecycleProjectEvaluator.evaluate(LifecycleProjectEvaluator.java:72)
+	at org.gradle.api.internal.project.DefaultProject.evaluateUnchecked(DefaultProject.java:825)
+	at org.gradle.api.internal.project.ProjectLifecycleController.lambda$ensureSelfConfigured$2(ProjectLifecycleController.java:85)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$maybeTransitionIfNotCurrentlyTransitioning$10(StateTransitionController.java:199)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:36)
+	at org.gradle.internal.model.StateTransitionController.maybeTransitionIfNotCurrentlyTransitioning(StateTransitionController.java:195)
+	at org.gradle.api.internal.project.ProjectLifecycleController.ensureSelfConfigured(ProjectLifecycleController.java:85)
+	at org.gradle.api.internal.project.DefaultProjectStateRegistry$ProjectStateImpl.ensureConfigured(DefaultProjectStateRegistry.java:385)
+	at org.gradle.execution.TaskPathProjectEvaluator.configure(TaskPathProjectEvaluator.java:42)
+	at org.gradle.execution.TaskPathProjectEvaluator.configureHierarchy(TaskPathProjectEvaluator.java:58)
+	at org.gradle.configuration.DefaultProjectsPreparer.prepareProjects(DefaultProjectsPreparer.java:50)
+	at org.gradle.configuration.BuildTreePreparingProjectsPreparer.prepareProjects(BuildTreePreparingProjectsPreparer.java:65)
+	at org.gradle.configuration.BuildOperationFiringProjectsPreparer$ConfigureBuild.run(BuildOperationFiringProjectsPreparer.java:52)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:29)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$1.execute(DefaultBuildOperationRunner.java:26)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.run(DefaultBuildOperationRunner.java:47)
+	at org.gradle.configuration.BuildOperationFiringProjectsPreparer.prepareProjects(BuildOperationFiringProjectsPreparer.java:40)
+	at org.gradle.initialization.VintageBuildModelController.lambda$prepareProjects$2(VintageBuildModelController.java:84)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$transitionIfNotPreviously$11(StateTransitionController.java:213)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:36)
+	at org.gradle.internal.model.StateTransitionController.transitionIfNotPreviously(StateTransitionController.java:209)
+	at org.gradle.initialization.VintageBuildModelController.prepareProjects(VintageBuildModelController.java:84)
+	at org.gradle.initialization.VintageBuildModelController.prepareToScheduleTasks(VintageBuildModelController.java:71)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.lambda$prepareToScheduleTasks$6(DefaultBuildLifecycleController.java:175)
+	at org.gradle.internal.model.StateTransitionController.lambda$doTransition$14(StateTransitionController.java:255)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:254)
+	at org.gradle.internal.model.StateTransitionController.lambda$maybeTransition$9(StateTransitionController.java:190)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:36)
+	at org.gradle.internal.model.StateTransitionController.maybeTransition(StateTransitionController.java:186)
+	at org.gradle.internal.build.DefaultBuildLifecycleController.prepareToScheduleTasks(DefaultBuildLifecycleController.java:173)
+	at org.gradle.internal.buildtree.DefaultBuildTreeWorkPreparer.scheduleRequestedTasks(DefaultBuildTreeWorkPreparer.java:36)
+	at org.gradle.internal.cc.impl.VintageBuildTreeWorkController$scheduleAndRunRequestedTasks$1.apply(VintageBuildTreeWorkController.kt:36)
+	at org.gradle.internal.cc.impl.VintageBuildTreeWorkController$scheduleAndRunRequestedTasks$1.apply(VintageBuildTreeWorkController.kt:35)
+	at org.gradle.composite.internal.DefaultIncludedBuildTaskGraph.withNewWorkGraph(DefaultIncludedBuildTaskGraph.java:112)
+	at org.gradle.internal.cc.impl.VintageBuildTreeWorkController.scheduleAndRunRequestedTasks(VintageBuildTreeWorkController.kt:35)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.lambda$scheduleAndRunTasks$1(DefaultBuildTreeLifecycleController.java:77)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.lambda$runBuild$4(DefaultBuildTreeLifecycleController.java:120)
+	at org.gradle.internal.model.StateTransitionController.lambda$transition$6(StateTransitionController.java:169)
+	at org.gradle.internal.model.StateTransitionController.doTransition(StateTransitionController.java:266)
+	at org.gradle.internal.model.StateTransitionController.lambda$transition$7(StateTransitionController.java:169)
+	at org.gradle.internal.work.DefaultSynchronizer.withLock(DefaultSynchronizer.java:46)
+	at org.gradle.internal.model.StateTransitionController.transition(StateTransitionController.java:169)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.runBuild(DefaultBuildTreeLifecycleController.java:117)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.scheduleAndRunTasks(DefaultBuildTreeLifecycleController.java:77)
+	at org.gradle.internal.buildtree.DefaultBuildTreeLifecycleController.scheduleAndRunTasks(DefaultBuildTreeLifecycleController.java:72)
+	at org.gradle.tooling.internal.provider.ExecuteBuildActionRunner.run(ExecuteBuildActionRunner.java:31)
+	at org.gradle.launcher.exec.ChainingBuildActionRunner.run(ChainingBuildActionRunner.java:35)
+	at org.gradle.internal.buildtree.ProblemReportingBuildActionRunner.run(ProblemReportingBuildActionRunner.java:49)
+	at org.gradle.launcher.exec.BuildOutcomeReportingBuildActionRunner.run(BuildOutcomeReportingBuildActionRunner.java:66)
+	at org.gradle.tooling.internal.provider.FileSystemWatchingBuildActionRunner.run(FileSystemWatchingBuildActionRunner.java:140)
+	at org.gradle.launcher.exec.BuildCompletionNotifyingBuildActionRunner.run(BuildCompletionNotifyingBuildActionRunner.java:41)
+	at org.gradle.launcher.exec.RootBuildLifecycleBuildActionExecutor.lambda$execute$0(RootBuildLifecycleBuildActionExecutor.java:54)
+	at org.gradle.composite.internal.DefaultRootBuildState.run(DefaultRootBuildState.java:130)
+	at org.gradle.launcher.exec.RootBuildLifecycleBuildActionExecutor.execute(RootBuildLifecycleBuildActionExecutor.java:54)
+	at org.gradle.internal.buildtree.InitDeprecationLoggingActionExecutor.execute(InitDeprecationLoggingActionExecutor.java:62)
+	at org.gradle.internal.buildtree.InitProblems.execute(InitProblems.java:36)
+	at org.gradle.internal.buildtree.DefaultBuildTreeContext.execute(DefaultBuildTreeContext.java:40)
+	at org.gradle.launcher.exec.BuildTreeLifecycleBuildActionExecutor.lambda$execute$0(BuildTreeLifecycleBuildActionExecutor.java:71)
+	at org.gradle.internal.buildtree.BuildTreeState.run(BuildTreeState.java:60)
+	at org.gradle.launcher.exec.BuildTreeLifecycleBuildActionExecutor.execute(BuildTreeLifecycleBuildActionExecutor.java:71)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor$3.call(RunAsBuildOperationBuildActionExecutor.java:61)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor$3.call(RunAsBuildOperationBuildActionExecutor.java:57)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:209)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$CallableBuildOperationWorker.execute(DefaultBuildOperationRunner.java:204)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:66)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner$2.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:166)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.execute(DefaultBuildOperationRunner.java:59)
+	at org.gradle.internal.operations.DefaultBuildOperationRunner.call(DefaultBuildOperationRunner.java:53)
+	at org.gradle.launcher.exec.RunAsBuildOperationBuildActionExecutor.execute(RunAsBuildOperationBuildActionExecutor.java:57)
+	at org.gradle.launcher.exec.RunAsWorkerThreadBuildActionExecutor.lambda$execute$0(RunAsWorkerThreadBuildActionExecutor.java:36)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.withLocks(DefaultWorkerLeaseService.java:263)
+	at org.gradle.internal.work.DefaultWorkerLeaseService.runAsWorkerThread(DefaultWorkerLeaseService.java:127)
+	at org.gradle.launcher.exec.RunAsWorkerThreadBuildActionExecutor.execute(RunAsWorkerThreadBuildActionExecutor.java:36)
+	at org.gradle.tooling.internal.provider.continuous.ContinuousBuildActionExecutor.execute(ContinuousBuildActionExecutor.java:110)
+	at org.gradle.tooling.internal.provider.SubscribableBuildActionExecutor.execute(SubscribableBuildActionExecutor.java:64)
+	at org.gradle.internal.session.DefaultBuildSessionContext.execute(DefaultBuildSessionContext.java:46)
+	at org.gradle.internal.buildprocess.execution.BuildSessionLifecycleBuildActionExecutor$ActionImpl.apply(BuildSessionLifecycleBuildActionExecutor.java:92)
+	at org.gradle.internal.buildprocess.execution.BuildSessionLifecycleBuildActionExecutor$ActionImpl.apply(BuildSessionLifecycleBuildActionExecutor.java:80)
+	at org.gradle.internal.session.BuildSessionState.run(BuildSessionState.java:71)
+	at org.gradle.internal.buildprocess.execution.BuildSessionLifecycleBuildActionExecutor.execute(BuildSessionLifecycleBuildActionExecutor.java:62)
+	at org.gradle.internal.buildprocess.execution.BuildSessionLifecycleBuildActionExecutor.execute(BuildSessionLifecycleBuildActionExecutor.java:41)
+	at org.gradle.internal.buildprocess.execution.StartParamsValidatingActionExecutor.execute(StartParamsValidatingActionExecutor.java:64)
+	at org.gradle.internal.buildprocess.execution.StartParamsValidatingActionExecutor.execute(StartParamsValidatingActionExecutor.java:32)
+	at org.gradle.internal.buildprocess.execution.SessionFailureReportingActionExecutor.execute(SessionFailureReportingActionExecutor.java:51)
+	at org.gradle.internal.buildprocess.execution.SessionFailureReportingActionExecutor.execute(SessionFailureReportingActionExecutor.java:39)
+	at org.gradle.internal.buildprocess.execution.SetupLoggingActionExecutor.execute(SetupLoggingActionExecutor.java:47)
+	at org.gradle.internal.buildprocess.execution.SetupLoggingActionExecutor.execute(SetupLoggingActionExecutor.java:31)
+	at org.gradle.launcher.daemon.server.exec.ExecuteBuild.doBuild(ExecuteBuild.java:70)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.WatchForDisconnection.execute(WatchForDisconnection.java:39)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ResetDeprecationLogger.execute(ResetDeprecationLogger.java:29)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.RequestStopIfSingleUsedDaemon.execute(RequestStopIfSingleUsedDaemon.java:35)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput.lambda$execute$0(ForwardClientInput.java:40)
+	at org.gradle.internal.daemon.clientinput.ClientInputForwarder.forwardInput(ClientInputForwarder.java:80)
+	at org.gradle.launcher.daemon.server.exec.ForwardClientInput.execute(ForwardClientInput.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogAndCheckHealth.execute(LogAndCheckHealth.java:64)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.LogToClient.doBuild(LogToClient.java:63)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment.doBuild(EstablishBuildEnvironment.java:84)
+	at org.gradle.launcher.daemon.server.exec.BuildCommandOnly.execute(BuildCommandOnly.java:37)
+	at org.gradle.launcher.daemon.server.api.DaemonCommandExecution.proceed(DaemonCommandExecution.java:104)
+	at org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy$1.run(StartBuildOrRespondWithBusy.java:52)
+	at org.gradle.launcher.daemon.server.DaemonStateCoordinator.lambda$runCommand$0(DaemonStateCoordinator.java:321)
+	at org.gradle.internal.concurrent.ExecutorPolicy$CatchAndRecordFailures.onExecute(ExecutorPolicy.java:64)
+	at org.gradle.internal.concurrent.AbstractManagedExecutor$1.run(AbstractManagedExecutor.java:48)
+
+
+BUILD FAILED in 1m 9s

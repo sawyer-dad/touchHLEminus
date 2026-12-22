@@ -7,6 +7,7 @@
  * has a different license. Please see vendor/SDL/LICENSE.txt for details.
  */
 import org.gradle.nativeplatform.platform.internal.DefaultNativePlatform
+import java.io.File
 
 plugins {
     id("com.android.application") version("8.10.1")
@@ -108,7 +109,7 @@ android {
     sourceSets {
         getByName("main") {
             java.srcDir("${rootDir.parentFile}/vendor/SDL/android-project/app/src/main/java")
-            assets.srcDir(java.io.File(layout.buildDirectory.get().asFile, "generated/licenseAssets"))
+            assets.srcDir(File(project.layout.buildDirectory.get().asFile, "generated/licenseAssets"))
         }
     }
 
@@ -128,7 +129,6 @@ android {
     lint {
         abortOnError = false
         checkReleaseBuilds = false
-        check = false
     }
     namespace = "org.touchhle.android"
 }
@@ -193,25 +193,32 @@ val generatedLicenseAssetsDir = layout.buildDirectory.dir("generated/licenseAsse
 val prepareLicenseAssets = tasks.register("prepareLicenseAssets") {
     dependsOn("buildCargoNdkRelease")
     doLast {
-        val outRoot = generatedLicenseAssetsDir.get().asFile.resolve("licenses")
+        val outRoot: File = generatedLicenseAssetsDir.get().asFile.resolve("licenses")
         outRoot.mkdirs()
-        val repoRoot = rootDir.parentFile
-        val cargoOutDirs = listOf(
+        val repoRoot: File = project.rootDir.parentFile
+        val dirs = ArrayList<File>()
+        val relPaths = listOf(
             "target/aarch64-linux-android/release/build",
             "target/release/build",
             "target/debug/build"
-        ).flatMap { rel ->
-            val d = java.io.File(repoRoot, rel)
-            d.listFiles()
-                ?.filter { it.isDirectory && it.name.lowercase().startsWith("touchhle-") }
-                ?: emptyList()
+        )
+        for (rel in relPaths) {
+            val buildDir = File(repoRoot, rel)
+            val entries = buildDir.listFiles()
+            if (entries != null) {
+                for (f in entries) {
+                    if (f.isDirectory && f.name.lowercase().startsWith("touchhle-")) {
+                        dirs.add(f)
+                    }
+                }
+            }
         }
         var rustDeps = ""
         var dynarmicLic: String? = null
-        for (d in cargoOutDirs) {
-            val outDir = java.io.File(d, "out")
-            val rd = java.io.File(outDir, "rust_dependencies.txt")
-            val dl = java.io.File(outDir, "dynarmic_license.txt")
+        for (d in dirs) {
+            val outDir = File(d, "out")
+            val rd = File(outDir, "rust_dependencies.txt")
+            val dl = File(outDir, "dynarmic_license.txt")
             if (rd.isFile && dl.isFile) {
                 rustDeps = rd.readText(Charsets.UTF_8)
                 dynarmicLic = dl.readText(Charsets.UTF_8)
@@ -219,8 +226,8 @@ val prepareLicenseAssets = tasks.register("prepareLicenseAssets") {
             }
         }
         if (dynarmicLic == null) {
-            val readmeFile = java.io.File(repoRoot, "vendor/dynarmic/README.md")
-            val licFile = java.io.File(repoRoot, "vendor/dynarmic/LICENSE.txt")
+            val readmeFile = File(repoRoot, "vendor/dynarmic/README.md")
+            val licFile = File(repoRoot, "vendor/dynarmic/LICENSE.txt")
             if (readmeFile.isFile && licFile.isFile) {
                 val readme = readmeFile.readText(Charsets.UTF_8).replace("\r\n", "\n")
                 val marker = "\nLegal\n-----\n"
@@ -237,10 +244,10 @@ val prepareLicenseAssets = tasks.register("prepareLicenseAssets") {
         if (rustDeps.isEmpty()) {
             rustDeps = "See Cargo.lock in the touchHLE source for the list of Rust dependencies and versions.\n"
         }
-        java.io.File(outRoot, "rust_dependencies.txt").writeText(rustDeps, Charsets.UTF_8)
-        java.io.File(outRoot, "dynarmic_license.txt").writeText(dynarmicLic ?: "", Charsets.UTF_8)
-        java.io.File(repoRoot, "vendor/PVRTDecompress/LICENSE.md")
-            .copyTo(java.io.File(outRoot, "pvrtd_license.txt"), overwrite = true)
+        File(outRoot, "rust_dependencies.txt").writeText(rustDeps, Charsets.UTF_8)
+        File(outRoot, "dynarmic_license.txt").writeText(dynarmicLic ?: "", Charsets.UTF_8)
+        File(repoRoot, "vendor/PVRTDecompress/LICENSE.md")
+            .copyTo(File(outRoot, "pvrtd_license.txt"), overwrite = true)
     }
 }
 tasks.matching { it.name == "mergeReleaseAssets" || it.name == "packageRelease" }.configureEach {

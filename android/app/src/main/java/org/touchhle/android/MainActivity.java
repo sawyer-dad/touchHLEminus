@@ -166,7 +166,7 @@ public class MainActivity extends AppCompatActivity {
                     startWallpaperPicker();
                     return true;
                 } else if (id == R.id.action_clear_wallpaper) {
-                    clearWallpaper();
+                    clearWallpaperImage();
                     return true;
                 } else if (id == R.id.action_copyright) {
                     showLicensesDialog();
@@ -1702,7 +1702,7 @@ public class MainActivity extends AppCompatActivity {
         t.start();
     }
 
-    private void clearWallpaper() {
+    private void clearWallpaperImage() {
         String[] names = new String[]{"touchHLE_wallpaper.png", "touchHLE_wallpaper.jpg", "touchHLE_wallpaper.jpeg"};
         for (String n : names) {
             File f = new File(baseDir, n);

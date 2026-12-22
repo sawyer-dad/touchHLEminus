@@ -114,30 +114,32 @@ jobs:
         run: |
           (7z -ogradle x gradle-8.11.1-bin.zip) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
 
-      # NDK 25.2.9519653 (r25c): avoid p7zip's non-portable -snld switch. Use
-      # preinstalled r25c if present, else extract via Python preserving symlinks.
+      # NDK 25.2.9519653 (r25c) via Python zipfile (preserves Unix symlinks & +x bits;
+      # avoids p7zip's non-portable -snld switch).
       - name: Setup Android NDK 25.2.9519653 and SDK platform 34
         shell: bash
         run: |
           cat > /tmp/extract_ndk.py <<'PY'
-          import os, stat, zipfile
-          with zipfile.ZipFile("android-ndk-r25c-linux.zip", "r") as zf:
+          import os, stat, sys, zipfile
+          zip_path = sys.argv[1]
+          out_root = os.path.abspath(sys.argv[2])
+          os.makedirs(out_root, exist_ok=True)
+          with zipfile.ZipFile(zip_path, "r") as zf:
               infos = zf.infolist()
               for info in infos:
                   name = info.filename
                   norm = os.path.normpath(name)
                   if norm.startswith("..") or os.path.isabs(norm):
                       raise RuntimeError("Unsafe zip path: " + name)
+                  dest = os.path.join(out_root, norm)
                   mode = (info.external_attr >> 16) & 0xFFFF
                   if stat.S_ISLNK(mode):
                       continue
                   if info.is_dir() or name.endswith("/"):
-                      os.makedirs(norm, exist_ok=True)
+                      os.makedirs(dest, exist_ok=True)
                   else:
-                      parent = os.path.dirname(norm)
-                      if parent:
-                          os.makedirs(parent, exist_ok=True)
-                      with zf.open(info, "r") as src, open(norm, "wb") as dst:
+                      os.makedirs(os.path.dirname(dest), exist_ok=True)
+                      with zf.open(info, "r") as src, open(dest, "wb") as dst:
                           while True:
                               buf = src.read(1048576)
                               if not buf:
@@ -145,51 +147,47 @@ jobs:
                               dst.write(buf)
                       perm = mode & 0o777
                       if perm:
-                          os.chmod(norm, perm)
+                          os.chmod(dest, perm)
               for info in infos:
                   name = info.filename
                   mode = (info.external_attr >> 16) & 0xFFFF
                   if stat.S_ISLNK(mode):
                       norm = os.path.normpath(name)
-                      parent = os.path.dirname(norm)
-                      if parent:
-                          os.makedirs(parent, exist_ok=True)
+                      dest = os.path.join(out_root, norm)
+                      os.makedirs(os.path.dirname(dest), exist_ok=True)
                       target = zf.read(info).decode("utf-8")
-                      if os.path.lexists(norm):
-                          os.unlink(norm)
-                      os.symlink(target, norm)
-          print("Extracted NDK with symlinks preserved.")
+                      if os.path.lexists(dest):
+                          os.unlink(dest)
+                      os.symlink(target, dest)
+          print("Extracted NDK to " + out_root)
           PY
           (
             set -e
             SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
             export ANDROID_HOME="$SDK_ROOT"
-            echo "SDK_ROOT=$SDK_ROOT"
-            ls -la "$SDK_ROOT/platforms" || true
+            NDK_EXTRACT_DIR="$GITHUB_WORKSPACE/android-ndk"
+            NDK_DIR="$NDK_EXTRACT_DIR/android-ndk-r25c"
+
+            ls -la "$SDK_ROOT/platforms" | head -n 5
             ls -la "$SDK_ROOT/ndk" || true
 
-            NDK_DIR="$SDK_ROOT/ndk/25.2.9519653"
-            LOCAL_NDK="$PWD/android-ndk/android-ndk-r25c"
-            if [ ! -f "$NDK_DIR/source.properties" ] && [ ! -x "$NDK_DIR/ndk-build" ]; then
-              mkdir -p "$PWD/android-ndk"
-              if [ ! -d "$LOCAL_NDK/toolchains" ]; then
-                echo "Downloading android-ndk-r25c..."
-                curl -fL --retry 3 --retry-delay 5 -o "$PWD/android-ndk-r25c-linux.zip" "https://dl.google.com/android/repository/android-ndk-r25c-linux.zip"
-                ls -lh "$PWD/android-ndk-r25c-linux.zip"
-                python3 /tmp/extract_ndk.py
-                rm -f "$PWD/android-ndk-r25c-linux.zip"
-              fi
-              if mkdir -p "$SDK_ROOT/ndk" 2>/dev/null && [ -w "$SDK_ROOT/ndk" ]; then
-                ln -sfn "$LOCAL_NDK" "$SDK_ROOT/ndk/25.2.9519653"
-              fi
+            if [ ! -d "$NDK_DIR/toolchains" ]; then
+              echo "Downloading android-ndk-r25c..."
+              curl -fL --retry 3 --retry-delay 5 -o "$GITHUB_WORKSPACE/android-ndk-r25c-linux.zip" "https://dl.google.com/android/repository/android-ndk-r25c-linux.zip"
+              python3 /tmp/extract_ndk.py "$GITHUB_WORKSPACE/android-ndk-r25c-linux.zip" "$NDK_EXTRACT_DIR"
+              rm -f "$GITHUB_WORKSPACE/android-ndk-r25c-linux.zip"
             fi
 
-            NDK_DIR="$SDK_ROOT/ndk/25.2.9519653"
-            if [ ! -d "$NDK_DIR/toolchains" ] && [ -d "$LOCAL_NDK/toolchains" ]; then
-              NDK_DIR="$LOCAL_NDK"
+            test -f "$NDK_DIR/source.properties"
+            grep -q "25.2.9519653" "$NDK_DIR/source.properties"
+            test -x "$NDK_DIR/toolchains/llvm/prebuilt/linux-x86_64/bin/clang"
+            cat "$NDK_DIR/source.properties"
+
+            # Also make it discoverable under the SDK's ndk/<version> directory.
+            if mkdir -p "$SDK_ROOT/ndk" 2>/dev/null; then
+              rm -rf "$SDK_ROOT/ndk/25.2.9519653"
+              ln -sfn "$NDK_DIR" "$SDK_ROOT/ndk/25.2.9519653"
             fi
-            echo "Using NDK_DIR=$NDK_DIR"
-            ls -la "$NDK_DIR" | head -n 20
 
             printf 'sdk.dir=%s\nndk.dir=%s\n' "$SDK_ROOT" "$NDK_DIR" > android/local.properties
             cat android/local.properties
@@ -203,7 +201,8 @@ jobs:
               yes | "$SDKMANAGER_BIN" --licenses >/dev/null 2>&1 || true
               "$SDKMANAGER_BIN" "platforms;android-34" "build-tools;34.0.0"
             fi
-            ls -la "$SDK_ROOT/platforms/android-34"
+            test -f "$SDK_ROOT/platforms/android-34/android.jar"
+            echo "Platform 34 android.jar verified."
           ) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
 
       - name: Cache Rust build artifacts
@@ -246,10 +245,7 @@ jobs:
           (
             set -e
             SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
-            NDK_DIR="$SDK_ROOT/ndk/25.2.9519653"
-            if [ ! -d "$NDK_DIR/toolchains" ]; then
-              NDK_DIR="$PWD/android-ndk/android-ndk-r25c"
-            fi
+            NDK_DIR="$GITHUB_WORKSPACE/android-ndk/android-ndk-r25c"
             export ANDROID_HOME="$SDK_ROOT"
             export ANDROID_NDK_HOME="$NDK_DIR"
             export ANDROID_NDK_ROOT="$NDK_DIR"

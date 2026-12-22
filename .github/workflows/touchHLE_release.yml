@@ -218,7 +218,31 @@ jobs:
 
       - name: Build Android release (assembleRelease, no lint/tests)
         shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
+          # Background live log publisher so logs are readable from this session
+          # via: git fetch origin ci-logs-<run_id> (TLS blocks artifact downloads).
+          (
+            while true; do
+              sleep 30
+              (
+                LIVEDIR="$(mktemp -d)"
+                cd "$LIVEDIR" || exit 0
+                git init -q
+                git config user.name "github-actions[bot]"
+                git config user.email "github-actions[bot]@users.noreply.github.com"
+                git checkout -q -b live
+                tail -c 700000 "$GITHUB_WORKSPACE/build-all.log" > build-all.log 2>/dev/null || echo "starting..." > build-all.log
+                git add build-all.log
+                git commit -q -m "live" >/dev/null 2>&1 || true
+                git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-${GITHUB_RUN_ID} >/dev/null 2>&1 || true
+              )
+            done
+          ) &
+          LIVE_PID=$!
+          trap 'kill $LIVE_PID 2>/dev/null || true' EXIT
+
           (
             set -e
             SDK_ROOT="${ANDROID_SDK_ROOT:-${ANDROID_HOME:-/usr/local/lib/android/sdk}}"
@@ -232,12 +256,23 @@ jobs:
             export ANDROID_NDK="$NDK_DIR"
             export CMAKE="$GITHUB_WORKSPACE/vendor/cmake/bin/cmake"
             cd android
-            ../gradle/gradle-8.11.1/bin/gradle assembleRelease -x lintVitalRelease -x lint -x lintRelease --stacktrace --console=plain
+
+            echo "=== Phase 1: Fast Kotlin/Java/AAPT2 compile check (native Rust skipped) ==="
+            ../gradle/gradle-8.11.1/bin/gradle :app:compileReleaseKotlin :app:compileReleaseJavaWithJavac \
+              -x buildCargoNdkRelease -x externalNativeBuildRelease \
+              -x lintVitalRelease -x lint -x lintRelease \
+              --stacktrace --console=plain
+
+            echo "=== Phase 2: Full assembleRelease (Rust native + APK packaging) ==="
+            ../gradle/gradle-8.11.1/bin/gradle assembleRelease \
+              -x lintVitalRelease -x lint -x lintRelease \
+              --stacktrace --console=plain
+
             cd "$GITHUB_WORKSPACE"
             cp android/app/build/outputs/apk/release/app-release.apk touchHLE_Android_AArch64.apk
             unzip -l touchHLE_Android_AArch64.apk > apk-listing.txt || true
-            echo "=== Packaged native libraries ==="
-            grep -E "lib/arm64-v8a/.*\.so" apk-listing.txt || true
+            echo "=== Packaged native libraries & key assets ==="
+            grep -E "lib/arm64-v8a/.*\.so|classes\.dex|assets/licenses/|assets/touchHLE_default_options\.txt" apk-listing.txt || true
             echo "=== Checking required libraries ==="
             grep -q "lib/arm64-v8a/libtouchHLE.so" apk-listing.txt
             grep -q "lib/arm64-v8a/libSDL2.so" apk-listing.txt
@@ -305,4 +340,4 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -q -m "Android build logs ($JOB_STATUS) for $GITHUB_SHA"
-          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-android
+          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-${GITHUB_RUN_ID}

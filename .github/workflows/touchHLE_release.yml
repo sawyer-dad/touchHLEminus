@@ -205,16 +205,6 @@ jobs:
             echo "Platform 34 android.jar verified."
           ) 2>&1 | tee -a "$GITHUB_WORKSPACE/build-all.log"
 
-      - name: Cache Rust build artifacts
-        uses: actions/cache@v4
-        with:
-          path: |
-            target
-          key: android-rust-target-${{ hashFiles('Cargo.lock') }}-${{ github.sha }}
-          restore-keys: |
-            android-rust-target-${{ hashFiles('Cargo.lock') }}-
-            android-rust-target-
-
       - name: Build Android release (assembleRelease, no lint/tests)
         shell: bash
         env:
@@ -235,7 +225,7 @@ jobs:
                 tail -c 700000 "$GITHUB_WORKSPACE/build-all.log" > build-all.log 2>/dev/null || echo "starting..." > build-all.log
                 git add build-all.log
                 git commit -q -m "live" >/dev/null 2>&1 || true
-                git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-${GITHUB_RUN_ID} >/dev/null 2>&1 || true
+                git push -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-live >/dev/null 2>&1 || true
               )
             done
           ) &
@@ -320,21 +310,21 @@ jobs:
           mkdir -p "$LOGDIR"
           cd "$LOGDIR"
           git init -q
-          git checkout -q -b ci-logs-android
+          git checkout -q -b final
           if [ -f "$GITHUB_WORKSPACE/build-all.log" ]; then
-            tail -c 1500000 "$GITHUB_WORKSPACE/build-all.log" > build-all.log
+            cp "$GITHUB_WORKSPACE/build-all.log" build-all.log
           else
             echo "No build-all.log produced." > build-all.log
           fi
           if [ -f "$GITHUB_WORKSPACE/apk-listing.txt" ]; then
             cp "$GITHUB_WORKSPACE/apk-listing.txt" apk-listing.txt
           fi
-          if [ -f "$GITHUB_WORKSPACE/android/local.properties" ]; then
-            cp "$GITHUB_WORKSPACE/android/local.properties" local.properties.txt
-          fi
           printf 'status=%s\ncommit=%s\nref=%s\nrun=%s\n' "$JOB_STATUS" "$GITHUB_SHA" "$GITHUB_REF" "$GITHUB_RUN_ID" > summary.txt
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add -A
           git commit -q -m "Android build logs ($JOB_STATUS) for $GITHUB_SHA"
-          git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-${GITHUB_RUN_ID}
+          for attempt in 1 2 3; do
+            git push --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:refs/heads/ci-logs-final && break
+            sleep 2
+          done

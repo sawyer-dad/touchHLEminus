@@ -196,35 +196,51 @@ val prepareLicenseAssets = tasks.register("prepareLicenseAssets") {
         val outRoot: File = generatedLicenseAssetsDir.get().asFile.resolve("licenses")
         outRoot.mkdirs()
         val repoRoot: File = project.rootDir.parentFile
-        val dirs = ArrayList<File>()
-        val relPaths = listOf(
+        // Root build.rs writes rust_dependencies.txt and dynarmic_license.txt into
+        // OUT_DIR. Newer Cargo uses build/touchHLE/<hash>/out; older Cargo uses
+        // build/touchhle-<hash>/out. Both work with this shallow directory walk.
+        val buildRoots = listOf(
             "target/aarch64-linux-android/release/build",
             "target/release/build",
             "target/debug/build"
         )
-        for (rel in relPaths) {
-            val buildDir = File(repoRoot, rel)
-            val entries = buildDir.listFiles()
-            if (entries != null) {
-                for (f in entries) {
-                    if (f.isDirectory && f.name.lowercase().startsWith("touchhle-")) {
-                        dirs.add(f)
+        var frontier = ArrayList<File>()
+        for (rel in buildRoots) {
+            val d = File(repoRoot, rel)
+            if (d.isDirectory) frontier.add(d)
+        }
+        val foundOut = ArrayList<File>()
+        for (level in 0 until 5) {
+            val next = ArrayList<File>()
+            for (cur in frontier) {
+                val outDir = if (cur.name == "out") cur else File(cur, "out")
+                if (File(outDir, "rust_dependencies.txt").isFile && File(outDir, "dynarmic_license.txt").isFile) {
+                    foundOut.add(outDir)
+                }
+                if (cur.name != "out") {
+                    val kids = cur.listFiles()
+                    if (kids != null) {
+                        for (k in kids) {
+                            if (k.isDirectory) next.add(k)
+                        }
                     }
                 }
             }
+            frontier = next
         }
+
         var rustDeps = ""
         var dynarmicLic: String? = null
-        for (d in dirs) {
-            val outDir = File(d, "out")
-            val rd = File(outDir, "rust_dependencies.txt")
-            val dl = File(outDir, "dynarmic_license.txt")
-            if (rd.isFile && dl.isFile) {
-                rustDeps = rd.readText(Charsets.UTF_8)
-                dynarmicLic = dl.readText(Charsets.UTF_8)
-                break
-            }
+        if (foundOut.isNotEmpty()) {
+            foundOut.sortByDescending { it.lastModified() }
+            val chosen = foundOut[0]
+            logger.lifecycle("Using Cargo license OUT_DIR: " + chosen.absolutePath)
+            rustDeps = File(chosen, "rust_dependencies.txt").readText(Charsets.UTF_8)
+            dynarmicLic = File(chosen, "dynarmic_license.txt").readText(Charsets.UTF_8)
+        } else {
+            logger.warn("Cargo OUT_DIR license files not found in target build dir; using README fallback for Dynarmic.")
         }
+
         if (dynarmicLic == null) {
             val readmeFile = File(repoRoot, "vendor/dynarmic/README.md")
             val licFile = File(repoRoot, "vendor/dynarmic/LICENSE.txt")
@@ -240,9 +256,6 @@ val prepareLicenseAssets = tasks.register("prepareLicenseAssets") {
                     lic
                 )
             }
-        }
-        if (rustDeps.isEmpty()) {
-            rustDeps = "See Cargo.lock in the touchHLE source for the list of Rust dependencies and versions.\n"
         }
         File(outRoot, "rust_dependencies.txt").writeText(rustDeps, Charsets.UTF_8)
         File(outRoot, "dynarmic_license.txt").writeText(dynarmicLic ?: "", Charsets.UTF_8)

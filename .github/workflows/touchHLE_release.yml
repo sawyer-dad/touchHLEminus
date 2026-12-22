@@ -259,6 +259,9 @@ jobs:
               --stacktrace --console=plain
 
             echo "=== Phase 2: Full assembleRelease (Rust native + APK packaging) ==="
+            # sdl2-sys's build.rs copies libSDL2.so into target/<triple>/release/deps
+            # which modern Cargo's separate build-dir layout may not create yet.
+            mkdir -p "$GITHUB_WORKSPACE/target/aarch64-linux-android/release/deps"
             ../gradle/gradle-8.11.1/bin/gradle assembleRelease \
               --stacktrace --console=plain
 
